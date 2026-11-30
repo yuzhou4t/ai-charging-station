@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "service": "AI充电站日报",
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-29T23:55:05.678Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-11-30T23:55:05.503Z",
   "timezone": "Asia/Shanghai",
   "windowLabel": "过去 24 小时",
   "summary": {
-    "totalItems": 0,
-    "mustRead": 0,
+    "totalItems": 3,
+    "mustRead": 3,
     "creatorUpdates": 0,
-    "officialUpdates": 0,
+    "officialUpdates": 3,
     "aihotPicks": 0,
     "sources": [
       {
@@ -23,7 +23,7 @@
         "id": "bilibili-chimp",
         "name": "第四种黑猩猩CHIMP",
         "group": "creator",
-        "status": "failed",
+        "status": "ok",
         "itemCount": 0
       },
       {
@@ -59,7 +59,7 @@
         "name": "OpenAI News",
         "group": "official",
         "status": "ok",
-        "itemCount": 0
+        "itemCount": 3
       },
       {
         "id": "langchain-blog",
@@ -78,9 +78,83 @@
     ]
   },
   "sections": {
-    "mustRead": [],
+    "mustRead": [
+      {
+        "id": "openai-news-71f1ad36b8e6",
+        "title": "Netomi 为企业开启智能体网络",
+        "summary": "Netomi 的 Agentic Digital Experience Studio 借助 OpenAI 的前沿智能，在每位客户探索品牌数字世界的过程中塑造其体验。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-11-30T08:00:00.000Z",
+        "links": {
+          "original": "https://openai.com/business/customer-stories/netomi-2026"
+        }
+      },
+      {
+        "id": "openai-news-1b0828ef262c",
+        "title": "人们必须始终掌控未来",
+        "summary": "OpenAI 提出一套共享 AI 安全标准的起点，旨在确保随着 AI 能力不断增强，人们仍能掌控局面。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "links": {
+          "original": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        }
+      },
+      {
+        "id": "openai-news-549087c37031",
+        "title": "Smart Biz iT 借助 dots 为小企业打造网络安全教练",
+        "summary": "创始人 Shawn Thornton 的 dot 能统筹任务和后续跟进，并发现问题，帮助他的小团队在开发 SecuriNav 的同时为客户提供服务。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "links": {
+          "original": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+        }
+      }
+    ],
     "creatorUpdates": [],
-    "officialUpdates": [],
+    "officialUpdates": [
+      {
+        "id": "openai-news-71f1ad36b8e6",
+        "title": "Netomi 为企业开启智能体网络",
+        "summary": "Netomi 的 Agentic Digital Experience Studio 借助 OpenAI 的前沿智能，在每位客户探索品牌数字世界的过程中塑造其体验。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-11-30T08:00:00.000Z",
+        "links": {
+          "original": "https://openai.com/business/customer-stories/netomi-2026"
+        }
+      },
+      {
+        "id": "openai-news-1b0828ef262c",
+        "title": "人们必须始终掌控未来",
+        "summary": "OpenAI 提出一套共享 AI 安全标准的起点，旨在确保随着 AI 能力不断增强，人们仍能掌控局面。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "links": {
+          "original": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        }
+      },
+      {
+        "id": "openai-news-549087c37031",
+        "title": "Smart Biz iT 借助 dots 为小企业打造网络安全教练",
+        "summary": "创始人 Shawn Thornton 的 dot 能统筹任务和后续跟进，并发现问题，帮助他的小团队在开发 SecuriNav 的同时为客户提供服务。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "links": {
+          "original": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+        }
+      }
+    ],
     "aihotPicks": []
   }
 }
