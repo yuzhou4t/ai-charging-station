@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "service": "AI充电站日报",
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-05T23:55:00.226Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-06T23:55:05.878Z",
   "timezone": "Asia/Shanghai",
   "windowLabel": "过去 24 小时",
   "summary": {
-    "totalItems": 4,
-    "mustRead": 4,
-    "creatorUpdates": 1,
+    "totalItems": 6,
+    "mustRead": 5,
+    "creatorUpdates": 0,
     "officialUpdates": 1,
-    "aihotPicks": 2,
+    "aihotPicks": 5,
     "sources": [
       {
         "id": "mmguo-home",
@@ -24,7 +24,7 @@
         "name": "第四种黑猩猩CHIMP",
         "group": "creator",
         "status": "ok",
-        "itemCount": 1
+        "itemCount": 0
       },
       {
         "id": "bilibili-donquixote",
@@ -59,126 +59,161 @@
         "name": "OpenAI News",
         "group": "official",
         "status": "ok",
-        "itemCount": 1
+        "itemCount": 0
       },
       {
         "id": "langchain-blog",
         "name": "LangChain Blog",
         "group": "official",
         "status": "ok",
-        "itemCount": 0
+        "itemCount": 1
       },
       {
         "id": "aihot",
         "name": "AI HOT",
         "group": "aihot",
         "status": "ok",
-        "itemCount": 2
+        "itemCount": 5
       }
     ]
   },
   "sections": {
     "mustRead": [
       {
-        "id": "bilibili-chimp-d63b6601a0a0",
-        "title": "Step 5 正式发布：四个模型横向评测",
-        "summary": "",
-        "source": "第四种黑猩猩CHIMP",
-        "sourceId": "bilibili-chimp",
+        "id": "langchain-blog-ffc2952dbe24",
+        "title": "工单系统对智能体为何效果惊人",
+        "summary": "Harrison Chase 谈工单系统为何如此适用于智能体，以及效果如何取决于工单由人还是智能体创建、由谁处理。",
+        "source": "LangChain Blog",
+        "sourceId": "langchain-blog",
         "category": null,
-        "publishedAt": "2026-12-05T09:58:39.000Z",
+        "publishedAt": "2026-12-06T22:21:11.000Z",
         "links": {
-          "original": "https://www.bilibili.com/video/BV1FhkYzJEHp"
+          "original": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents"
         }
       },
       {
-        "id": "openai-news-fddf190b49d8",
-        "title": "OpenAI 与 Anthropic 就密码学领域近期进展发表联合声明",
-        "summary": "OpenAI 和 Anthropic 报告称，网络上使用的部分密码技术存在弱点，并支持加快采用 NIST 的后量子标准；这些标准不受相关问题影响。",
-        "source": "OpenAI News",
-        "sourceId": "openai-news",
-        "category": null,
-        "publishedAt": "2026-12-05T09:00:00.000Z",
-        "links": {
-          "original": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-        }
-      },
-      {
-        "id": "aihot-3c7943fe5bef",
-        "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-        "summary": "英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。",
-        "source": "TechCrunch：AI（RSS）",
+        "id": "aihot-dd522ff97424",
+        "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+        "summary": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。",
+        "source": "IT之家·人工智能",
         "sourceId": "aihot",
         "category": "industry",
-        "publishedAt": "2026-12-05T01:29:08.000Z",
+        "publishedAt": "2026-12-06T22:56:58.093Z",
         "links": {
-          "original": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+          "original": "https://www.ithome.com/1/037/798.htm"
         }
       },
       {
-        "id": "aihot-ecfff066ffdd",
-        "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-        "summary": "Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。",
-        "source": "Replit：Blog（RSS）",
+        "id": "aihot-8b30b8931b13",
+        "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
+        "summary": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。",
+        "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
         "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-05T00:00:00.000Z",
+        "category": "tip",
+        "publishedAt": "2026-12-06T19:05:28.000Z",
         "links": {
-          "original": "https://replit.com/blog/encryption-y2k-moment"
+          "original": "https://x.com/adocomplete/status/2129653467438624817"
+        }
+      },
+      {
+        "id": "aihot-b1ef6ed61dc3",
+        "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
+        "summary": "Anthropic 开发者关系的 Ado Kukic 讲解 Claude 在聊天中生成的交互式 HTML 可视化：由 Claude 根据问题从零生成、非模板套用，可点击图内元素触发下一步提示，也可直接要求“画成图”“加个滑块”或上传 CSV 让 Claude 出图。",
+        "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+        "sourceId": "aihot",
+        "category": "tip",
+        "publishedAt": "2026-12-06T21:21:56.000Z",
+        "links": {
+          "original": "https://x.com/adocomplete/status/2129687810810724826"
+        }
+      },
+      {
+        "id": "aihot-04f110bd06dd",
+        "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+        "summary": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。",
+        "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+        "sourceId": "aihot",
+        "category": "tip",
+        "publishedAt": "2026-12-06T00:00:14.000Z",
+        "links": {
+          "original": "https://x.com/adocomplete/status/2129365260142551501"
         }
       }
     ],
-    "creatorUpdates": [
-      {
-        "id": "bilibili-chimp-d63b6601a0a0",
-        "title": "Step 5 正式发布：四个模型横向评测",
-        "summary": "",
-        "source": "第四种黑猩猩CHIMP",
-        "sourceId": "bilibili-chimp",
-        "category": null,
-        "publishedAt": "2026-12-05T09:58:39.000Z",
-        "links": {
-          "original": "https://www.bilibili.com/video/BV1FhkYzJEHp"
-        }
-      }
-    ],
+    "creatorUpdates": [],
     "officialUpdates": [
       {
-        "id": "openai-news-fddf190b49d8",
-        "title": "OpenAI 与 Anthropic 就密码学领域近期进展发表联合声明",
-        "summary": "OpenAI 和 Anthropic 报告称，网络上使用的部分密码技术存在弱点，并支持加快采用 NIST 的后量子标准；这些标准不受相关问题影响。",
-        "source": "OpenAI News",
-        "sourceId": "openai-news",
+        "id": "langchain-blog-ffc2952dbe24",
+        "title": "工单系统对智能体为何效果惊人",
+        "summary": "Harrison Chase 谈工单系统为何如此适用于智能体，以及效果如何取决于工单由人还是智能体创建、由谁处理。",
+        "source": "LangChain Blog",
+        "sourceId": "langchain-blog",
         "category": null,
-        "publishedAt": "2026-12-05T09:00:00.000Z",
+        "publishedAt": "2026-12-06T22:21:11.000Z",
         "links": {
-          "original": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+          "original": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents"
         }
       }
     ],
     "aihotPicks": [
       {
-        "id": "aihot-3c7943fe5bef",
-        "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-        "summary": "英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。",
-        "source": "TechCrunch：AI（RSS）",
+        "id": "aihot-dd522ff97424",
+        "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+        "summary": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。",
+        "source": "IT之家·人工智能",
         "sourceId": "aihot",
         "category": "industry",
-        "publishedAt": "2026-12-05T01:29:08.000Z",
+        "publishedAt": "2026-12-06T22:56:58.093Z",
         "links": {
-          "original": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+          "original": "https://www.ithome.com/1/037/798.htm"
         }
       },
       {
-        "id": "aihot-ecfff066ffdd",
-        "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-        "summary": "Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。",
-        "source": "Replit：Blog（RSS）",
+        "id": "aihot-8b30b8931b13",
+        "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
+        "summary": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。",
+        "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+        "sourceId": "aihot",
+        "category": "tip",
+        "publishedAt": "2026-12-06T19:05:28.000Z",
+        "links": {
+          "original": "https://x.com/adocomplete/status/2129653467438624817"
+        }
+      },
+      {
+        "id": "aihot-b1ef6ed61dc3",
+        "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
+        "summary": "Anthropic 开发者关系的 Ado Kukic 讲解 Claude 在聊天中生成的交互式 HTML 可视化：由 Claude 根据问题从零生成、非模板套用，可点击图内元素触发下一步提示，也可直接要求“画成图”“加个滑块”或上传 CSV 让 Claude 出图。",
+        "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+        "sourceId": "aihot",
+        "category": "tip",
+        "publishedAt": "2026-12-06T21:21:56.000Z",
+        "links": {
+          "original": "https://x.com/adocomplete/status/2129687810810724826"
+        }
+      },
+      {
+        "id": "aihot-04f110bd06dd",
+        "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+        "summary": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。",
+        "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+        "sourceId": "aihot",
+        "category": "tip",
+        "publishedAt": "2026-12-06T00:00:14.000Z",
+        "links": {
+          "original": "https://x.com/adocomplete/status/2129365260142551501"
+        }
+      },
+      {
+        "id": "aihot-0d1a0ae6e49b",
+        "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
+        "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。",
+        "source": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
         "sourceId": "aihot",
         "category": "industry",
-        "publishedAt": "2026-12-05T00:00:00.000Z",
+        "publishedAt": "2026-12-06T17:10:26.000Z",
         "links": {
-          "original": "https://replit.com/blog/encryption-y2k-moment"
+          "original": "https://x.com/ClementDelangue/status/2129624519023469036"
         }
       }
     ]
