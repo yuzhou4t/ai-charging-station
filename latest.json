@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "service": "AI充电站日报",
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-07T23:55:02.511Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T23:55:05.249Z",
   "timezone": "Asia/Shanghai",
   "windowLabel": "过去 24 小时",
   "summary": {
-    "totalItems": 11,
+    "totalItems": 35,
     "mustRead": 5,
-    "creatorUpdates": 2,
-    "officialUpdates": 0,
-    "aihotPicks": 9,
+    "creatorUpdates": 1,
+    "officialUpdates": 5,
+    "aihotPicks": 10,
     "sources": [
       {
         "id": "mmguo-home",
@@ -45,7 +45,7 @@
         "name": "卡兹克（AI HOT兜底）",
         "group": "creator",
         "status": "ok",
-        "itemCount": 2
+        "itemCount": 1
       },
       {
         "id": "claude-blog",
@@ -59,221 +59,282 @@
         "name": "OpenAI News",
         "group": "official",
         "status": "ok",
-        "itemCount": 0
+        "itemCount": 3
       },
       {
         "id": "langchain-blog",
         "name": "LangChain Blog",
         "group": "official",
         "status": "ok",
-        "itemCount": 0
+        "itemCount": 2
       },
       {
         "id": "aihot",
         "name": "AI HOT",
         "group": "aihot",
         "status": "ok",
-        "itemCount": 10
+        "itemCount": 30
       }
     ]
   },
   "sections": {
     "mustRead": [
       {
-        "id": "aihot-khazix-fcd9801ba12c",
-        "title": "AI与密码学危机始末：从Anthropic格密码论文到OpenAI与Anthropic联合声明",
-        "summary": "作者梳理近一周AI与密码学危机的全过程：Anthropic 11月30日公开格密码学论文及Lean形式化证明，12月2日白宫、NSA、CISA联合警告，9家科技巨头发声明要求加快向后量子密码学迁移，Cloudflare将迁移目标提前到2027年，比特币一度跌破42000美元。",
+        "id": "aihot-khazix-1173e18a9f46",
+        "title": "卡兹克分享\"100倍\"优化Prompt及Gemini探索加Claude验证的工作流",
+        "summary": "卡兹克分享近期流行的\"100倍\"妄想式Prompt，通过给定远超常理的目标让Agent跳出原有架构框架寻找优化盲点。",
         "source": "X：卡兹克 (@Khazix0918)",
         "sourceId": "aihot-khazix",
-        "category": "industry",
-        "publishedAt": "2026-12-07T02:35:03.000Z",
-        "links": {
-          "original": "https://x.com/Khazix0918/status/2129766608050815467"
-        }
-      },
-      {
-        "id": "aihot-khazix-8aa56191e9b7",
-        "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
-        "summary": "作者梳理了近期AI与密码学危机的完整时间线。",
-        "source": "公众号：数字生命卡兹克",
-        "sourceId": "aihot-khazix",
-        "category": "industry",
-        "publishedAt": "2026-12-06T23:56:00.000Z",
-        "links": {
-          "original": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw"
-        }
-      },
-      {
-        "id": "aihot-34350a3b39db",
-        "title": "Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议",
-        "summary": "Anthropic 的 Ado Kukic 介绍 Claude Code 新的 advisor 功能：用户指定顾问模型，Claude 在选择方案前、同一错误反复出现时、说 done 之前等时机调用它，顾问能看到完整对话和工具调用结果并返回建议；若建议与证据冲突，Claude 会说明而不盲从。",
-        "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-        "sourceId": "aihot",
         "category": "tip",
-        "publishedAt": "2026-12-07T17:35:53.000Z",
+        "publishedAt": "2026-12-08T02:24:59.000Z",
         "links": {
-          "original": "https://x.com/adocomplete/status/2129993310014222790"
+          "original": "https://x.com/Khazix0918/status/2130126462825243134"
         }
       },
       {
-        "id": "aihot-5b1278104b0e",
-        "title": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型",
-        "summary": "蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。",
-        "source": "X：蚂蚁百灵 (@AntLingAGI)",
-        "sourceId": "aihot",
-        "category": "ai-models",
-        "publishedAt": "2026-12-07T16:58:30.000Z",
+        "id": "openai-news-87a48817501e",
+        "title": "Millennium 扩大对 OpenAI 模型和专业能力的使用",
+        "summary": "Millennium 正根据一项多年期协议，扩大对 ChatGPT 和 Codex 的使用。OpenAI 工程师将继续与这家投资公司的团队合作。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-12-08T05:00:00.000Z",
         "links": {
-          "original": "https://x.com/AntLingAGI/status/2129983905034100982"
+          "original": "https://openai.com/index/millennium-expands-openai-access"
         }
       },
       {
-        "id": "aihot-c313baad55b2",
-        "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
-        "summary": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。",
-        "source": "GitHub Blog",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-07T16:54:29.000Z",
+        "id": "langchain-blog-31d79407a031",
+        "title": "构建持久运行的智能体",
+        "summary": "持久运行的智能体会围绕目标持续工作、始终保持运行、随时间不断改进，并覆盖多个团队和工具。了解如何设计、观察和管理它们的行为。",
+        "source": "LangChain Blog",
+        "sourceId": "langchain-blog",
+        "category": null,
+        "publishedAt": "2026-12-08T19:24:53.000Z",
         "links": {
-          "original": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+          "original": "https://www.langchain.com/blog/building-persistent-agents"
+        }
+      },
+      {
+        "id": "openai-news-abe4bc0126d0",
+        "title": "扩大关键漏洞的协同响应",
+        "summary": "了解 OpenAI 如何借助 Codex 协调漏洞响应、评估各类软件产品面临的风险，并在补丁发布前测试防御措施。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-12-08T18:00:00.000Z",
+        "links": {
+          "original": "https://openai.com/index/vulnerability-response-with-ai"
+        }
+      },
+      {
+        "id": "openai-news-7bf01cafdafe",
+        "title": "Perplexity 借助 Codex 和 Daybreak 构建并保障 AI 搜索安全",
+        "summary": "了解 Perplexity 用户如何使用 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，以及其工程师如何借助 Codex 和 Daybreak 开发软件。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-12-08T08:00:00.000Z",
+        "links": {
+          "original": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
         }
       }
     ],
     "creatorUpdates": [
       {
-        "id": "aihot-khazix-fcd9801ba12c",
-        "title": "AI与密码学危机始末：从Anthropic格密码论文到OpenAI与Anthropic联合声明",
-        "summary": "作者梳理近一周AI与密码学危机的全过程：Anthropic 11月30日公开格密码学论文及Lean形式化证明，12月2日白宫、NSA、CISA联合警告，9家科技巨头发声明要求加快向后量子密码学迁移，Cloudflare将迁移目标提前到2027年，比特币一度跌破42000美元。",
+        "id": "aihot-khazix-1173e18a9f46",
+        "title": "卡兹克分享\"100倍\"优化Prompt及Gemini探索加Claude验证的工作流",
+        "summary": "卡兹克分享近期流行的\"100倍\"妄想式Prompt，通过给定远超常理的目标让Agent跳出原有架构框架寻找优化盲点。",
         "source": "X：卡兹克 (@Khazix0918)",
         "sourceId": "aihot-khazix",
-        "category": "industry",
-        "publishedAt": "2026-12-07T02:35:03.000Z",
+        "category": "tip",
+        "publishedAt": "2026-12-08T02:24:59.000Z",
         "links": {
-          "original": "https://x.com/Khazix0918/status/2129766608050815467"
-        }
-      },
-      {
-        "id": "aihot-khazix-8aa56191e9b7",
-        "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
-        "summary": "作者梳理了近期AI与密码学危机的完整时间线。",
-        "source": "公众号：数字生命卡兹克",
-        "sourceId": "aihot-khazix",
-        "category": "industry",
-        "publishedAt": "2026-12-06T23:56:00.000Z",
-        "links": {
-          "original": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw"
+          "original": "https://x.com/Khazix0918/status/2130126462825243134"
         }
       }
     ],
-    "officialUpdates": [],
+    "officialUpdates": [
+      {
+        "id": "openai-news-87a48817501e",
+        "title": "Millennium 扩大对 OpenAI 模型和专业能力的使用",
+        "summary": "Millennium 正根据一项多年期协议，扩大对 ChatGPT 和 Codex 的使用。OpenAI 工程师将继续与这家投资公司的团队合作。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-12-08T05:00:00.000Z",
+        "links": {
+          "original": "https://openai.com/index/millennium-expands-openai-access"
+        }
+      },
+      {
+        "id": "langchain-blog-31d79407a031",
+        "title": "构建持久运行的智能体",
+        "summary": "持久运行的智能体会围绕目标持续工作、始终保持运行、随时间不断改进，并覆盖多个团队和工具。了解如何设计、观察和管理它们的行为。",
+        "source": "LangChain Blog",
+        "sourceId": "langchain-blog",
+        "category": null,
+        "publishedAt": "2026-12-08T19:24:53.000Z",
+        "links": {
+          "original": "https://www.langchain.com/blog/building-persistent-agents"
+        }
+      },
+      {
+        "id": "openai-news-abe4bc0126d0",
+        "title": "扩大关键漏洞的协同响应",
+        "summary": "了解 OpenAI 如何借助 Codex 协调漏洞响应、评估各类软件产品面临的风险，并在补丁发布前测试防御措施。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-12-08T18:00:00.000Z",
+        "links": {
+          "original": "https://openai.com/index/vulnerability-response-with-ai"
+        }
+      },
+      {
+        "id": "openai-news-7bf01cafdafe",
+        "title": "Perplexity 借助 Codex 和 Daybreak 构建并保障 AI 搜索安全",
+        "summary": "了解 Perplexity 用户如何使用 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，以及其工程师如何借助 Codex 和 Daybreak 开发软件。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-12-08T08:00:00.000Z",
+        "links": {
+          "original": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+        }
+      },
+      {
+        "id": "langchain-blog-7b7a60aa0df3",
+        "title": "https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith",
+        "summary": "",
+        "source": "LangChain Blog",
+        "sourceId": "langchain-blog",
+        "category": null,
+        "publishedAt": "2026-12-08T19:32:12.000Z",
+        "links": {
+          "original": "https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith"
+        }
+      }
+    ],
     "aihotPicks": [
       {
-        "id": "aihot-34350a3b39db",
-        "title": "Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议",
-        "summary": "Anthropic 的 Ado Kukic 介绍 Claude Code 新的 advisor 功能：用户指定顾问模型，Claude 在选择方案前、同一错误反复出现时、说 done 之前等时机调用它，顾问能看到完整对话和工具调用结果并返回建议；若建议与证据冲突，Claude 会说明而不盲从。",
+        "id": "aihot-3ee00195a90b",
+        "title": "MiniMax 发布 MiniMax Code：同等质量下 Token 消耗降低 57.1% 并开源",
+        "summary": "MiniMax 发布 Agent 产品 MiniMax Code，在覆盖软件工程、终端、浏览器与桌面操作、深度检索的 230 个综合任务上盲测 8 款主流 Harness，得分 57.59% 与最高分 Claude Code（58.18%）统计无显著差异，单任务 Token 减少 57.1%，加权成本降低 55.1%。",
+        "source": "公众号：MiniMax（稀宇科技）",
+        "sourceId": "aihot",
+        "category": "paper",
+        "publishedAt": "2026-12-08T23:30:00.000Z",
+        "links": {
+          "original": "https://mp.weixin.qq.com/s/0L9RHlKzCfA6CMpDa7LLLw"
+        }
+      },
+      {
+        "id": "aihot-b9bf82b01b76",
+        "title": "OpenAI 用 Codex 协助发现并追踪 Windows .NET Framework 漏洞，Microsoft 已修复",
+        "summary": "OpenAI 宣布 Microsoft 已修复 @SLCyberSec 用 Codex 和 Daybreak 模型发现的 Windows .NET Framework 严重漏洞，OpenAI 协调了响应。",
+        "source": "X：OpenAI (@OpenAI)",
+        "sourceId": "aihot",
+        "category": "industry",
+        "publishedAt": "2026-12-08T22:31:03.000Z",
+        "links": {
+          "original": "https://x.com/OpenAI/status/2130429982266843333"
+        }
+      },
+      {
+        "id": "aihot-ce2388812ca7",
+        "title": "Claude Code 实用技巧：用 worktree 让会话和 subagent 各自隔离文件夹与分支",
+        "summary": "Anthropic 开发者关系团队成员介绍 Claude Code 的 worktree 隔离用法：claude --worktree {name} 给会话独立的文件夹和分支。",
         "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
         "sourceId": "aihot",
         "category": "tip",
-        "publishedAt": "2026-12-07T17:35:53.000Z",
+        "publishedAt": "2026-12-08T17:23:38.000Z",
         "links": {
-          "original": "https://x.com/adocomplete/status/2129993310014222790"
+          "original": "https://x.com/adocomplete/status/2130352617612247227"
         }
       },
       {
-        "id": "aihot-5b1278104b0e",
-        "title": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型",
-        "summary": "蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。",
-        "source": "X：蚂蚁百灵 (@AntLingAGI)",
+        "id": "aihot-13e74d8e1e63",
+        "title": "Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
+        "summary": "Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。",
+        "source": "Anthropic：Claude.dev 开发者博客（RSS）",
         "sourceId": "aihot",
-        "category": "ai-models",
-        "publishedAt": "2026-12-07T16:58:30.000Z",
+        "category": "tip",
+        "publishedAt": "2026-12-08T12:00:00.000Z",
         "links": {
-          "original": "https://x.com/AntLingAGI/status/2129983905034100982"
+          "original": "https://claude.dev/blog/unhobbling-agent-harnesses/"
         }
       },
       {
-        "id": "aihot-c313baad55b2",
-        "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
-        "summary": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。",
-        "source": "GitHub Blog",
+        "id": "aihot-31e83a217c9a",
+        "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+        "summary": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。",
+        "source": "Google DeepMind：Blog（RSS）",
         "sourceId": "aihot",
         "category": "ai-products",
-        "publishedAt": "2026-12-07T16:54:29.000Z",
+        "publishedAt": "2026-12-08T14:20:38.000Z",
         "links": {
-          "original": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+          "original": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
         }
       },
       {
-        "id": "aihot-d1ecbde84947",
-        "title": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录",
-        "summary": "OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。",
-        "source": "TechCrunch：AI（RSS）",
+        "id": "aihot-cfc774c50fbd",
+        "title": "Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上",
+        "summary": "Anthropic 工程师 Mohamed Hegazy 介绍其合并 PR 数量 23 周增长超过 12 倍（周合并量从 3,099 升至 38,876）、Claude Code 和 Claude 应用 PR 约每 45 天翻倍后，代码审查体系如何跟上。",
+        "source": "Anthropic：Claude.dev 开发者博客（RSS）",
         "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-07T15:47:33.000Z",
+        "category": "tip",
+        "publishedAt": "2026-12-08T12:00:00.000Z",
         "links": {
-          "original": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+          "original": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
         }
       },
       {
-        "id": "aihot-ab5edab67199",
-        "title": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
-        "summary": "Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。",
+        "id": "aihot-658001ac8178",
+        "title": "HappyWan 宣布加入 Runware 创意产品体系",
+        "summary": "HappyWan 官方宣布其视频模型 HappyWan（Wan4.0）已接入 Runware 创意产品体系，并感谢相关支持者。引用 Runware 的介绍称，该模型上线首日即开放，为阿里一体化视频模型，单次生成最长 45 秒并带原生音频（此前 Wan3.0 为 30 秒），支持最高 1080p 输出、每请求最多 50 张参考图、10 段参考视频和 10 段参考音频、首帧/尾帧控制、单次多处定点编辑与视频扩展，模型 ID 为 alibaba:happywan@0，价格自 $0.05 per second 起。",
+        "source": "X：HappyWan (@HappyWanAI)",
+        "sourceId": "aihot",
+        "category": "ai-products",
+        "publishedAt": "2026-12-08T09:44:11.000Z",
+        "links": {
+          "original": "https://x.com/HappyWanAI/status/2130236993410048103"
+        }
+      },
+      {
+        "id": "aihot-ec247c6d6685",
+        "title": "Addy Osmani 谈有或没有智能体的好写作",
+        "summary": "Addy Osmani 发文讨论如何在使用或不用 AI 智能体的情况下写出好文章，核心观点是好写作必须有用、清晰且属于你自己，模型能改进句子但无法替代个人经历、立场和独特视角。",
+        "source": "X：Addy Osmani (@addyosmani)",
+        "sourceId": "aihot",
+        "category": "tip",
+        "publishedAt": "2026-12-08T07:12:24.000Z",
+        "links": {
+          "original": "https://x.com/addyosmani/status/2130198795678015606"
+        }
+      },
+      {
+        "id": "aihot-5bdb206809cc",
+        "title": "Anthropic 推出开放标准 Workload Authorization Grant，让 Agent 以独立身份安全访问系统",
+        "summary": "Anthropic 发布对开放标准 Workload Authorization Grant（WAG）的支持，该标准基于 OAuth，让每个 Agent 拥有可追溯的短期凭证和按权限限定的访问，无需共享 API key。",
         "source": "Claude：Blog（网页）",
         "sourceId": "aihot",
-        "category": "tip",
-        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "category": "ai-products",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
         "links": {
-          "original": "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents"
+          "original": "https://claude.com/blog/workload-authorization-grant"
         }
       },
       {
-        "id": "aihot-a181f1d9dc73",
-        "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
-        "summary": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。",
-        "source": "OpenRouter：Announcements（RSS）",
+        "id": "aihot-c8b91805ff2d",
+        "title": "World Labs 发布 Atlas 技术报告：用自回归视角合成统一 3D 重建与生成",
+        "summary": "World Labs 发布 Atlas 技术报告，Atlas 是一个 14B 参数的自回归扩散模型，通过视角合成统一 3D 重建与生成，逐帧生成并以所有先前帧为条件，原生上下文为 128 帧、1280×720。",
+        "source": "World Labs 官方博客",
         "sourceId": "aihot",
-        "category": "tip",
-        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "category": "paper",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
         "links": {
-          "original": "https://openrouter.ai/blog/insights/deepseek-vs-claude/"
-        }
-      },
-      {
-        "id": "aihot-35555c16dac1",
-        "title": "Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单",
-        "summary": "Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。",
-        "source": "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
-        "sourceId": "aihot",
-        "category": "tip",
-        "publishedAt": "2026-12-07T21:08:43.000Z",
-        "links": {
-          "original": "https://x.com/poteto/status/2130046873268334977"
-        }
-      },
-      {
-        "id": "aihot-23b42ff3bbfe",
-        "title": "Ai2 开源发布 Vernier 模型，将 NOAA 预报降尺度到 100 米分辨率",
-        "summary": "Ai2 开源发布 AI 模型 Vernier，把 NOAA 未来两天预报细化 30 倍至 100 米网格，覆盖美国本土及加拿大、墨西哥部分地区，输出风速、温度和露点地图及置信区间。",
-        "source": "Ai2 / Allen Institute for AI（RSS）",
-        "sourceId": "aihot",
-        "category": "ai-models",
-        "publishedAt": "2026-12-07T08:00:00.000Z",
-        "links": {
-          "original": "https://allenai.org/blog/weather-downscaling"
-        }
-      },
-      {
-        "id": "aihot-d96f3e2fbfc2",
-        "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
-        "summary": "TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。",
-        "source": "TechCrunch：AI（RSS）",
-        "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-07T21:23:35.000Z",
-        "links": {
-          "original": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+          "original": "https://worldlabs.ai/blog/atlas-paper"
         }
       }
     ]
