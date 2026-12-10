@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "service": "AI充电站日报",
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-09T23:55:04.929Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T23:55:04.762Z",
   "timezone": "Asia/Shanghai",
   "windowLabel": "过去 24 小时",
   "summary": {
-    "totalItems": 28,
+    "totalItems": 25,
     "mustRead": 5,
-    "creatorUpdates": 1,
-    "officialUpdates": 7,
+    "creatorUpdates": 3,
+    "officialUpdates": 4,
     "aihotPicks": 10,
     "sources": [
       {
@@ -45,320 +45,308 @@
         "name": "卡兹克（AI HOT兜底）",
         "group": "creator",
         "status": "ok",
-        "itemCount": 1
+        "itemCount": 3
       },
       {
         "id": "claude-blog",
         "name": "Claude Blog",
         "group": "official",
         "status": "ok",
-        "itemCount": 2
+        "itemCount": 0
       },
       {
         "id": "openai-news",
         "name": "OpenAI News",
         "group": "official",
         "status": "ok",
-        "itemCount": 3
+        "itemCount": 4
       },
       {
         "id": "langchain-blog",
         "name": "LangChain Blog",
         "group": "official",
         "status": "ok",
-        "itemCount": 2
+        "itemCount": 0
       },
       {
         "id": "aihot",
         "name": "AI HOT",
         "group": "aihot",
         "status": "ok",
-        "itemCount": 23
+        "itemCount": 20
       }
     ]
   },
   "sections": {
     "mustRead": [
       {
-        "id": "aihot-khazix-76dba32c128b",
-        "title": "实测Nano Banana 3：长板极长的偏科生图模型",
-        "summary": "作者实测Google发布的Nano Banana 3生图模型，认为其长板极长，新增图层拆分、透明通道PNG直出、精准编辑、HEX色号、SVG直出和8K超分（API一次0.34美金）等能力，但生图质量几乎没有提升。作者指出该模型基模仍是Gemini 3.6 Flash而非Gemini 4，并给出图层拆分通用提示词模板和编辑时明确不改内容的技巧。",
+        "id": "aihot-khazix-419b338dab57",
+        "title": "卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端里互相派活协同",
+        "summary": "作者开源了名为 Agent Cast 的 Skill（MIT 协议，地址 https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast），让用户在 Claude Code、Codex、Antigravity 等原有 Agent 客户端中用一句话调用其他 Agent 协同，无需切换窗口复制粘贴。",
         "source": "公众号：数字生命卡兹克",
         "sourceId": "aihot-khazix",
-        "category": "ai-models",
-        "publishedAt": "2026-12-09T00:04:49.000Z",
+        "category": "tip",
+        "publishedAt": "2026-12-09T23:56:00.000Z",
         "links": {
-          "original": "https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw"
+          "original": "https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g"
         }
       },
       {
-        "id": "openai-news-57b29edd7d88",
-        "title": "马自达与 OpenAI 如何借助 Astra 重新思考汽车设计",
-        "summary": "马自达与 OpenAI 探索将 AI 智能体用于汽车设计，通过仿真测试碰撞部件、改善空气动力学性能，并为未来研究提供参考。",
-        "source": "OpenAI News",
-        "sourceId": "openai-news",
-        "category": null,
-        "publishedAt": "2026-12-09T16:00:00.000Z",
+        "id": "aihot-khazix-31ad0f4176da",
+        "title": "卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端内协同",
+        "summary": "作者开源了自己编写的 Agent 调度 Skill「Agent Cast」，MIT 协议，让用户在 Claude Code、Codex、Antigravity 等原有客户端里不切窗口即可调用其他 Agent 协同。",
+        "source": "X：卡兹克 (@Khazix0918)",
+        "sourceId": "aihot-khazix",
+        "category": "tip",
+        "publishedAt": "2026-12-10T03:37:07.000Z",
         "links": {
-          "original": "https://openai.com/index/mazda-openai-automotive-design-astra"
+          "original": "https://x.com/Khazix0918/status/2130869392066126206"
         }
       },
       {
-        "id": "aihot-71f6ce9d96cb",
-        "title": "Google 宣布 Gemini agent for business 今日起全球推出",
-        "summary": "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全机制。",
-        "source": "X：Sundar Pichai (@sundarpichai)",
-        "sourceId": "aihot",
+        "id": "aihot-khazix-62dca3874399",
+        "title": "极简Skill实现多Agent调度",
+        "summary": "作者开源了一个极简Skill，用于Agent调度，面向习惯官方Harness（如Claude、Antigravity、Codex）或觉得Orca、T3 Code等ADE产品学习成本高的普通用户。它功能不如ADE全面，但胜在方便简单，也能稳定支持WorkBuddy、MiniMax Code等国内Agent。",
+        "source": "X：卡兹克 (@Khazix0918)",
+        "sourceId": "aihot-khazix",
         "category": "ai-products",
-        "publishedAt": "2026-12-09T16:54:04.000Z",
+        "publishedAt": "2026-12-10T07:12:02.000Z",
         "links": {
-          "original": "https://x.com/sundarpichai/status/2130707563381694577"
+          "original": "https://x.com/Khazix0918/status/2130923479755305402"
         }
       },
       {
-        "id": "langchain-blog-1b086bef324f",
-        "title": "使用 LangSmith Managed Agents 构建持久运行的智能体",
-        "summary": "LangSmith Managed Agents 为团队提供简便途径，可在任意模型提供商上构建、部署和改进持久运行的智能体，并支持 LangSmith Cloud、BYOC 或自托管部署。",
-        "source": "LangChain Blog",
-        "sourceId": "langchain-blog",
-        "category": null,
-        "publishedAt": "2026-12-09T18:13:27.000Z",
+        "id": "aihot-4542ba481c12",
+        "title": "Nvidia 延迟提交的季报将更新风险因素从 3 项增至 11 项",
+        "summary": "Nvidia 延迟提交的季度文件将更新风险因素从 3 项增至 11 项。其中一项涉及 neocloud GPU 租赁伙伴，Nvidia 已承诺买下其无法外售的产能，该承诺与 11 月披露的最高 1180 亿美元担保并列，其中 1050 亿美元覆盖俄亥俄州一个与 OpenAI 关联园区的租约，Nvidia 称至今未付款。",
+        "source": "X：Rohan Paul (@rohanpaul_ai)",
+        "sourceId": "aihot",
+        "category": "industry",
+        "publishedAt": "2026-12-10T03:00:03.000Z",
         "links": {
-          "original": "https://www.langchain.com/blog/langsmith-managed-agents"
+          "original": "https://x.com/rohanpaul_ai/status/2130860063015465419"
         }
       },
       {
-        "id": "openai-news-bf8bf169b242",
-        "title": "OpenAI 与 Moonshot 合作，提前采取干预措施以帮助防范暴力相关伤害",
-        "summary": "了解 OpenAI 与 Moonshot 如何通过聊天内警告和临时暂停账号，强化 ChatGPT 的安全防护，帮助防范暴力相关伤害。",
-        "source": "OpenAI News",
-        "sourceId": "openai-news",
-        "category": null,
-        "publishedAt": "2026-12-09T18:00:00.000Z",
+        "id": "aihot-2c66bcd84d5b",
+        "title": "Epoch AI 分析 OpenAI 与 Anthropic 收入若持续增长，2027 年或达 5000 亿至 1 万亿美元",
+        "summary": "Epoch AI 客座文章提出模型：OpenAI 与 Anthropic 合并年化收入在 2026 年 9 月约 1200 亿美元（OpenAI 约 500 亿、Anthropic 约 700 亿），基准月增速约 10%，其间两次“解锁”式激增分别与编码和智能体相关。",
+        "source": "Epoch AI：Gradient Updates（RSS）",
+        "sourceId": "aihot",
+        "category": "opinion",
+        "publishedAt": "2026-12-10T18:26:05.000Z",
         "links": {
-          "original": "https://openai.com/index/violence-interventions-in-chatgpt"
+          "original": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth"
         }
       }
     ],
     "creatorUpdates": [
       {
-        "id": "aihot-khazix-76dba32c128b",
-        "title": "实测Nano Banana 3：长板极长的偏科生图模型",
-        "summary": "作者实测Google发布的Nano Banana 3生图模型，认为其长板极长，新增图层拆分、透明通道PNG直出、精准编辑、HEX色号、SVG直出和8K超分（API一次0.34美金）等能力，但生图质量几乎没有提升。作者指出该模型基模仍是Gemini 3.6 Flash而非Gemini 4，并给出图层拆分通用提示词模板和编辑时明确不改内容的技巧。",
+        "id": "aihot-khazix-419b338dab57",
+        "title": "卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端里互相派活协同",
+        "summary": "作者开源了名为 Agent Cast 的 Skill（MIT 协议，地址 https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast），让用户在 Claude Code、Codex、Antigravity 等原有 Agent 客户端中用一句话调用其他 Agent 协同，无需切换窗口复制粘贴。",
         "source": "公众号：数字生命卡兹克",
         "sourceId": "aihot-khazix",
-        "category": "ai-models",
-        "publishedAt": "2026-12-09T00:04:49.000Z",
+        "category": "tip",
+        "publishedAt": "2026-12-09T23:56:00.000Z",
         "links": {
-          "original": "https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw"
+          "original": "https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g"
+        }
+      },
+      {
+        "id": "aihot-khazix-31ad0f4176da",
+        "title": "卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端内协同",
+        "summary": "作者开源了自己编写的 Agent 调度 Skill「Agent Cast」，MIT 协议，让用户在 Claude Code、Codex、Antigravity 等原有客户端里不切窗口即可调用其他 Agent 协同。",
+        "source": "X：卡兹克 (@Khazix0918)",
+        "sourceId": "aihot-khazix",
+        "category": "tip",
+        "publishedAt": "2026-12-10T03:37:07.000Z",
+        "links": {
+          "original": "https://x.com/Khazix0918/status/2130869392066126206"
+        }
+      },
+      {
+        "id": "aihot-khazix-62dca3874399",
+        "title": "极简Skill实现多Agent调度",
+        "summary": "作者开源了一个极简Skill，用于Agent调度，面向习惯官方Harness（如Claude、Antigravity、Codex）或觉得Orca、T3 Code等ADE产品学习成本高的普通用户。它功能不如ADE全面，但胜在方便简单，也能稳定支持WorkBuddy、MiniMax Code等国内Agent。",
+        "source": "X：卡兹克 (@Khazix0918)",
+        "sourceId": "aihot-khazix",
+        "category": "ai-products",
+        "publishedAt": "2026-12-10T07:12:02.000Z",
+        "links": {
+          "original": "https://x.com/Khazix0918/status/2130923479755305402"
         }
       }
     ],
     "officialUpdates": [
       {
-        "id": "openai-news-57b29edd7d88",
-        "title": "马自达与 OpenAI 如何借助 Astra 重新思考汽车设计",
-        "summary": "马自达与 OpenAI 探索将 AI 智能体用于汽车设计，通过仿真测试碰撞部件、改善空气动力学性能，并为未来研究提供参考。",
+        "id": "openai-news-9d9f450ca306",
+        "title": "用 AI 重建分子结构",
+        "summary": "OpenAI 与 Ligo Biosciences 开发了 CryoAnalysisBench，用于测试 AI 完成 100 项冷冻电镜（cryo-EM）任务的表现。GPT-6.2 Astra 在一些较简单的分子结构任务中取得了与专家相当的结果。",
         "source": "OpenAI News",
         "sourceId": "openai-news",
         "category": null,
-        "publishedAt": "2026-12-09T16:00:00.000Z",
+        "publishedAt": "2026-12-10T08:00:00.000Z",
         "links": {
-          "original": "https://openai.com/index/mazda-openai-automotive-design-astra"
+          "original": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
         }
       },
       {
-        "id": "langchain-blog-1b086bef324f",
-        "title": "使用 LangSmith Managed Agents 构建持久运行的智能体",
-        "summary": "LangSmith Managed Agents 为团队提供简便途径，可在任意模型提供商上构建、部署和改进持久运行的智能体，并支持 LangSmith Cloud、BYOC 或自托管部署。",
-        "source": "LangChain Blog",
-        "sourceId": "langchain-blog",
-        "category": null,
-        "publishedAt": "2026-12-09T18:13:27.000Z",
-        "links": {
-          "original": "https://www.langchain.com/blog/langsmith-managed-agents"
-        }
-      },
-      {
-        "id": "openai-news-bf8bf169b242",
-        "title": "OpenAI 与 Moonshot 合作，提前采取干预措施以帮助防范暴力相关伤害",
-        "summary": "了解 OpenAI 与 Moonshot 如何通过聊天内警告和临时暂停账号，强化 ChatGPT 的安全防护，帮助防范暴力相关伤害。",
+        "id": "openai-news-ca0712fea990",
+        "title": "投资旧金山",
+        "summary": "OpenAI 承诺向 Housing Accelerator Fund 提供最高 1 亿美元贷款，旨在帮助旧金山停滞的住房项目破土动工。",
         "source": "OpenAI News",
         "sourceId": "openai-news",
         "category": null,
-        "publishedAt": "2026-12-09T18:00:00.000Z",
+        "publishedAt": "2026-12-10T15:00:00.000Z",
         "links": {
-          "original": "https://openai.com/index/violence-interventions-in-chatgpt"
+          "original": "https://openai.com/index/investing-in-san-francisco-housing"
         }
       },
       {
-        "id": "langchain-blog-bb1d3ff0d824",
-        "title": "公民评估员：公民开发者缺失的另一半",
-        "summary": "要让智能体成功投入生产，中小企业也需要持续评估并改进智能体的行为。我们将这一角色称为“公民评估员”。了解更多。",
-        "source": "LangChain Blog",
-        "sourceId": "langchain-blog",
-        "category": null,
-        "publishedAt": "2026-12-09T11:33:07.000Z",
-        "links": {
-          "original": "https://www.langchain.com/blog/citizen-evaluator-developer"
-        }
-      },
-      {
-        "id": "openai-news-f1f0a6dfb352",
-        "title": "AI 会消耗多少水和电？",
-        "summary": "一项新研究估算了 ChatGPT 和 Codex 查询所消耗的能源、水资源及产生的排放。了解研究发现、方法和局限。",
+        "id": "openai-news-e9ad5c8c9f52",
+        "title": "致敬人权捍卫者",
+        "summary": "值此世界人权日，OpenAI 分享了面向 AI 使用者人权捍卫者的资源，介绍如何保护账户安全、管理数据以及举报问题。",
         "source": "OpenAI News",
         "sourceId": "openai-news",
         "category": null,
-        "publishedAt": "2026-12-09T09:00:00.000Z",
+        "publishedAt": "2026-12-10T14:00:00.000Z",
         "links": {
-          "original": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+          "original": "https://openai.com/index/honoring-human-rights-defenders"
         }
       },
       {
-        "id": "claude-blog-8967bbc241d5",
-        "title": "文章｜2026 年 12 月 8 日｜解除智能体工具链的束缚",
-        "summary": "常见的工具链反模式会限制前沿模型的能力；Claude API 技能中的两个命令 harness-audit 和 prompt-audit 可帮助你发现并修复这些问题。Claude Platform、Claude Code（在新标签页中打开）。Claude 博客更新。",
-        "source": "Claude Blog",
-        "sourceId": "claude-blog",
+        "id": "openai-news-d58d1d89a421",
+        "title": "澳大利亚用户的补充隐私信息",
+        "summary": "了解 OpenAI 的计算机程序可能会使用哪些个人信息，以便为澳大利亚用户管理账户并提供个性化服务。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
         "category": null,
-        "publishedAt": null,
+        "publishedAt": "2026-12-10T12:00:00.000Z",
         "links": {
-          "original": "https://claude.dev/blog/unhobbling-agent-harnesses/"
-        }
-      },
-      {
-        "id": "claude-blog-3a43ad92cdcb",
-        "title": "文章｜2026 年 12 月 8 日｜我们的 PR 数量每 45 天翻一番，代码审查如何跟上？",
-        "summary": "介绍我们如何决定哪些改动需要人工审查：在 Claude Code CLI 和 Claude 应用中，回滚次数减少了约三分之二，而我们合并的改动数量超过原来的 7 倍。Claude Code（在新标签页中打开）。Claude 博客更新。",
-        "source": "Claude Blog",
-        "sourceId": "claude-blog",
-        "category": null,
-        "publishedAt": null,
-        "links": {
-          "original": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+          "original": "https://openai.com/policies/au-privacy-information"
         }
       }
     ],
     "aihotPicks": [
       {
-        "id": "aihot-71f6ce9d96cb",
-        "title": "Google 宣布 Gemini agent for business 今日起全球推出",
-        "summary": "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全机制。",
-        "source": "X：Sundar Pichai (@sundarpichai)",
+        "id": "aihot-4542ba481c12",
+        "title": "Nvidia 延迟提交的季报将更新风险因素从 3 项增至 11 项",
+        "summary": "Nvidia 延迟提交的季度文件将更新风险因素从 3 项增至 11 项。其中一项涉及 neocloud GPU 租赁伙伴，Nvidia 已承诺买下其无法外售的产能，该承诺与 11 月披露的最高 1180 亿美元担保并列，其中 1050 亿美元覆盖俄亥俄州一个与 OpenAI 关联园区的租约，Nvidia 称至今未付款。",
+        "source": "X：Rohan Paul (@rohanpaul_ai)",
         "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-09T16:54:04.000Z",
+        "category": "industry",
+        "publishedAt": "2026-12-10T03:00:03.000Z",
         "links": {
-          "original": "https://x.com/sundarpichai/status/2130707563381694577"
+          "original": "https://x.com/rohanpaul_ai/status/2130860063015465419"
         }
       },
       {
-        "id": "aihot-d9221b32eb71",
-        "title": "Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个",
-        "summary": "Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。",
-        "source": "Cloudflare AI 博客",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-09T20:27:24.000Z",
-        "links": {
-          "original": "https://blog.cloudflare.com/new-security-audit-skill/"
-        }
-      },
-      {
-        "id": "aihot-ac96567a9967",
-        "title": "Anthropic 推出 Claude Code 云端定时任务，支持定时、GitHub 事件和 /fire API 触发",
-        "summary": "Anthropic 开发者关系员工 Ado Kukic 介绍 Claude Code 云端定时任务（前称 routine）：保存的提示词、仓库、环境和连接器可按计划、GitHub 事件或带 bearer token 的 /fire API 端点触发。",
-        "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-        "sourceId": "aihot",
-        "category": "tip",
-        "publishedAt": "2026-12-09T17:50:37.000Z",
-        "links": {
-          "original": "https://x.com/adocomplete/status/2130721797083664851"
-        }
-      },
-      {
-        "id": "aihot-1fb70c475319",
-        "title": "Anthropic 在 Messages API 推出异步工具，Claude 等待工具时可持续工作",
-        "summary": "Anthropic 发布异步工具（async tools），在 Messages API 正式可用，Claude Managed Agents（公测）中也支持。",
-        "source": "Claude：Blog（网页）",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-09T00:00:00.000Z",
-        "links": {
-          "original": "https://claude.com/blog/async-tools"
-        }
-      },
-      {
-        "id": "aihot-c06145e075a4",
-        "title": "OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token",
-        "summary": "OpenRouter 用 20 个技能库在 Claude Sonnet 5.5、GPT-6 Luna 和 DeepSeek V4.1 Flash 上测试 Claude Skills 的按需加载机制，180 次运行中按需加载比把全部技能放进 system prompt 减少 91% 到 94% 输入 token。",
-        "source": "OpenRouter：Announcements（RSS）",
-        "sourceId": "aihot",
-        "category": "tip",
-        "publishedAt": "2026-12-09T00:00:00.000Z",
-        "links": {
-          "original": "https://openrouter.ai/blog/insights/what-are-claude-skills/"
-        }
-      },
-      {
-        "id": "aihot-05a3727ffe25",
-        "title": "OpenClaw 12.6+ 支持 Google AI Ultra 订阅直连 Gemini 4 模型",
-        "summary": "OpenClaw 宣布 12.6+ 版本正式支持在产品内直接使用 Google AI Ultra 订阅，并获得 GoogleDeepMind 官方支持。用户可直接用 Gemini 4 模型，无需 API key，目前以 pilot 形式提供，采用独立用量额度，只需 Sign in with Google 登录。",
-        "source": "X：OpenClaw (@openclaw)",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-09T22:34:48.000Z",
-        "links": {
-          "original": "https://x.com/openclaw/status/2130793311766233305"
-        }
-      },
-      {
-        "id": "aihot-364929b992d9",
-        "title": "Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4",
-        "summary": "Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。",
-        "source": "Google Blog：AI（RSS）",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-09T22:30:00.000Z",
-        "links": {
-          "original": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
-        }
-      },
-      {
-        "id": "aihot-ea2f9e91301d",
-        "title": "Midjourney 向往期订阅用户发放 25 张免费图片额度以体验 V9 模型",
-        "summary": "Midjourney 宣布曾订阅但当前未付费的用户可直接登录，免费获得 25 张图片额度，试用其最新 V9 图像模型。其引用内容介绍 V9 带来 live-image 预览（输入时实时呈现）、4K 放大器、新编辑模型、更好的排版以及支持更长复杂提示词的 thinking mode。",
-        "source": "X：Midjourney (@midjourney)",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-09T22:03:52.000Z",
-        "links": {
-          "original": "https://x.com/midjourney/status/2130785527070949681"
-        }
-      },
-      {
-        "id": "aihot-a8fbaaf07328",
-        "title": "Midjourney 发布 V9 图像模型，新增 4K 放大、实时预览与 thinking mode",
-        "summary": "Midjourney 发布 V9 图像模型，主打更细腻、更细节的生成效果。新功能包括输入时的实时图像预览、4K 放大器、新的编辑模型、更好的排版文字，以及面向更长更复杂提示词的 thinking mode。",
-        "source": "X：Midjourney (@midjourney)",
-        "sourceId": "aihot",
-        "category": "ai-models",
-        "publishedAt": "2026-12-09T20:19:52.000Z",
-        "links": {
-          "original": "https://x.com/midjourney/status/2130759354194518145"
-        }
-      },
-      {
-        "id": "aihot-f7915293ee8c",
-        "title": "AI 加密恐慌解读：公钥密码学为何可能被 AI 攻破",
-        "summary": "Understanding AI 撰文解释近期 AI 与加密相关的风波：Anthropic 公布针对 ML-KEM 的理论攻击，NSA 随后建议加速向后量子密码过渡，Cloudflare CEO 称事情重大但不能透露细节。",
-        "source": "Timothy B. Lee：Understanding AI（RSS）",
+        "id": "aihot-2c66bcd84d5b",
+        "title": "Epoch AI 分析 OpenAI 与 Anthropic 收入若持续增长，2027 年或达 5000 亿至 1 万亿美元",
+        "summary": "Epoch AI 客座文章提出模型：OpenAI 与 Anthropic 合并年化收入在 2026 年 9 月约 1200 亿美元（OpenAI 约 500 亿、Anthropic 约 700 亿），基准月增速约 10%，其间两次“解锁”式激增分别与编码和智能体相关。",
+        "source": "Epoch AI：Gradient Updates（RSS）",
         "sourceId": "aihot",
         "category": "opinion",
-        "publishedAt": "2026-12-09T21:45:40.000Z",
+        "publishedAt": "2026-12-10T18:26:05.000Z",
         "links": {
-          "original": "https://www.understandingai.org/p/the-ai-encryption-scare-explained"
+          "original": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth"
+        }
+      },
+      {
+        "id": "aihot-9cd29e732323",
+        "title": "Microsoft MAI Code 2.1 以 1/10 成本在 AA Coding Index 达到第 6 名，与 GPT 6.2 Astra 同分",
+        "summary": "Microsoft AI 宣布 MAI Code 2.1 在 Artificial Analysis Coding Agent Index 得分 53，排第 6，与 GPT 6.2 Astra 同分但每任务成本约为其 1/10，比 MAI Code 2 提升 14 分。该结果基于 GitHub Copilot CLI 测得，官方称即将通过 GitHub Copilot 和 Microsoft Foundry 向开发者开放。",
+        "source": "X：Microsoft AI (@MicrosoftAI)",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-10T16:12:45.000Z",
+        "links": {
+          "original": "https://x.com/MicrosoftAI/status/2131059553689280603"
+        }
+      },
+      {
+        "id": "aihot-4f2863a8984f",
+        "title": "CMU 推出 Safety Nudges 浏览器扩展，在 ChatGPT 和 Claude 对话中实时提示潜在风险",
+        "summary": "CMU 团队发布 Safety Nudges，一款 Chrome 扩展，用另一个提供商的外部 LLM 审查 ChatGPT 和 Claude 的对话，按 14 类风险（含过度自信、潜在幻觉、谄媚、拟人化语言、隐私风险）给出上下文警告、风险等级和证据片段。",
+        "source": "CMU：Machine Learning Blog",
+        "sourceId": "aihot",
+        "category": "paper",
+        "publishedAt": "2026-12-10T00:07:59.000Z",
+        "links": {
+          "original": "https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/"
+        }
+      },
+      {
+        "id": "aihot-c8ae139d20a5",
+        "title": "Claude Duet 结束研究预览，正式向 Pro、Max、Ultra 和 Team 订阅者开放",
+        "summary": "Anthropic 宣布 Claude Duet 正式结束研究预览，取消等待名单，向 Pro、Max、Ultra 和 Team 订阅者开放，支持 iOS、Android、Mac 和网页，暂不覆盖 EEA、英国和瑞士。相比预览版，正式版完成更多工作、减少打扰、与其他 Claude 产品整合更深、展示更多执行过程；发送邮件或购买等重要操作会先询问用户，但已排定的任务不会每次都问。",
+        "source": "Claude 应用发布说明",
+        "sourceId": "aihot",
+        "category": "ai-products",
+        "publishedAt": "2026-12-10T00:00:00.000Z",
+        "links": {
+          "original": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+        }
+      },
+      {
+        "id": "aihot-ba06721e59a7",
+        "title": "英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本",
+        "summary": "英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片也不含其实质性部分。法院同时强调，若模型被证明存储了受版权作品，或预装在设备上进口，结果可能不同。",
+        "source": "The Decoder：AI News（RSS）",
+        "sourceId": "aihot",
+        "category": "industry",
+        "publishedAt": "2026-12-10T19:01:31.000Z",
+        "links": {
+          "original": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+        }
+      },
+      {
+        "id": "aihot-08eaf4b09d9a",
+        "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
+        "summary": "Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。",
+        "source": "Google Blog：AI（RSS）",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-10T17:00:00.000Z",
+        "links": {
+          "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        }
+      },
+      {
+        "id": "aihot-4e1e1a3f0217",
+        "title": "Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络",
+        "summary": "Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。",
+        "source": "Google DeepMind：Blog（RSS）",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-10T13:59:25.000Z",
+        "links": {
+          "original": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+        }
+      },
+      {
+        "id": "aihot-c0d09453dee2",
+        "title": "美国众议院两项法案拟对开源权重模型实施KYC审查并限制权重发布",
+        "summary": "X用户Alexey Fateev称，美国众议院正推进两项针对开源权重AI的两党法案：一项要求平台对上传或下载特定开源AI模型的用户进行身份登记，另一项拟在相关机构出具认定后限制美国境内模型权重发布，并设有罚款条款。",
+        "source": "Hacker News：AI 热帖",
+        "sourceId": "aihot",
+        "category": "industry",
+        "publishedAt": "2026-12-10T09:25:06.000Z",
+        "links": {
+          "original": "https://twitter.com/superalesha/status/2130956967006908910"
+        }
+      },
+      {
+        "id": "aihot-14fee7dbda94",
+        "title": "Ai2 与 Google Cloud 合作训练下一代 Olmo：72.6B 参数 MoE 模型用 3072 块 TPU v4 预训练 14 万亿 token",
+        "summary": "Ai2 与 Google Cloud 合作训练下一代 Olmo，这是一个总参数 72.6B、每 token 激活 4.1B 的混合专家模型，用单切片 3072 块 Cloud TPU v4 在 17.8 天内完成 14 万亿 token 预训练，初步评测表现与 Olmo 3 32B 相当或更好，训练计算量减少约 70%。",
+        "source": "Ai2 / Allen Institute for AI（RSS）",
+        "sourceId": "aihot",
+        "category": "paper",
+        "publishedAt": "2026-12-10T08:00:00.000Z",
+        "links": {
+          "original": "https://allenai.org/blog/google-cloud-neurips"
         }
       }
     ]
