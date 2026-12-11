@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "service": "AI充电站日报",
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-10T23:55:04.762Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-11T23:55:02.520Z",
   "timezone": "Asia/Shanghai",
   "windowLabel": "过去 24 小时",
   "summary": {
     "totalItems": 25,
     "mustRead": 5,
     "creatorUpdates": 3,
-    "officialUpdates": 4,
+    "officialUpdates": 2,
     "aihotPicks": 10,
     "sources": [
       {
@@ -59,7 +59,7 @@
         "name": "OpenAI News",
         "group": "official",
         "status": "ok",
-        "itemCount": 4
+        "itemCount": 2
       },
       {
         "id": "langchain-blog",
@@ -73,280 +73,256 @@
         "name": "AI HOT",
         "group": "aihot",
         "status": "ok",
-        "itemCount": 20
+        "itemCount": 22
       }
     ]
   },
   "sections": {
     "mustRead": [
       {
-        "id": "aihot-khazix-419b338dab57",
-        "title": "卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端里互相派活协同",
-        "summary": "作者开源了名为 Agent Cast 的 Skill（MIT 协议，地址 https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast），让用户在 Claude Code、Codex、Antigravity 等原有 Agent 客户端中用一句话调用其他 Agent 协同，无需切换窗口复制粘贴。",
-        "source": "公众号：数字生命卡兹克",
-        "sourceId": "aihot-khazix",
-        "category": "tip",
-        "publishedAt": "2026-12-09T23:56:00.000Z",
+        "id": "aihot-ad1d81f6b3cc",
+        "title": "GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%",
+        "summary": "OpenRouter 宣布 OpenAI 的 GPT-6.3 Astra 上线，standard 和 fast 两种模式的服务速度比 GPT-6.2 Astra 快 25%。OpenAI 报告该模型 Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon 和 Claude Fable 5.2，并在 Vals Code Migration 上取得 89.6% 的新高。",
+        "source": "X：OpenRouter (@OpenRouter)",
+        "sourceId": "aihot",
+        "category": "ai-products",
+        "publishedAt": "2026-12-11T19:18:54.000Z",
         "links": {
-          "original": "https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g"
+          "original": "https://x.com/OpenRouter/status/2131468787677598086"
         }
       },
       {
-        "id": "aihot-khazix-31ad0f4176da",
-        "title": "卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端内协同",
-        "summary": "作者开源了自己编写的 Agent 调度 Skill「Agent Cast」，MIT 协议，让用户在 Claude Code、Codex、Antigravity 等原有客户端里不切窗口即可调用其他 Agent 协同。",
-        "source": "X：卡兹克 (@Khazix0918)",
-        "sourceId": "aihot-khazix",
-        "category": "tip",
-        "publishedAt": "2026-12-10T03:37:07.000Z",
+        "id": "aihot-5180ccf5804f",
+        "title": "GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出",
+        "summary": "Arena 宣布 OpenAI 的 GPT-6.3 Astra 已进入 Arena，用户可前往 Agent Arena 实测，分数稍后公布。Agent Arena 通过全球用户数百万个真实长程智能体任务评测模型，模型可调用网页搜索、文件系统和终端工具，排行榜用因果追踪方法按结果相对平均模型衡量表现。",
+        "source": "X：Arena (@arena)",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-11T19:14:36.000Z",
         "links": {
-          "original": "https://x.com/Khazix0918/status/2130869392066126206"
+          "original": "https://x.com/arena/status/2131467704590856192"
         }
       },
       {
-        "id": "aihot-khazix-62dca3874399",
-        "title": "极简Skill实现多Agent调度",
-        "summary": "作者开源了一个极简Skill，用于Agent调度，面向习惯官方Harness（如Claude、Antigravity、Codex）或觉得Orca、T3 Code等ADE产品学习成本高的普通用户。它功能不如ADE全面，但胜在方便简单，也能稳定支持WorkBuddy、MiniMax Code等国内Agent。",
+        "id": "aihot-khazix-ebd4302bb1b2",
+        "title": "GPT-6.3 Astra 两小时做太空电梯特效",
+        "summary": "以及GPT-6.3 Astra大人，花了两个小时，用Blender做出来的《流浪地球2》那经典的太空电梯特效...",
         "source": "X：卡兹克 (@Khazix0918)",
         "sourceId": "aihot-khazix",
         "category": "ai-products",
-        "publishedAt": "2026-12-10T07:12:02.000Z",
+        "publishedAt": "2026-12-11T23:46:25.000Z",
         "links": {
-          "original": "https://x.com/Khazix0918/status/2130923479755305402"
+          "original": "https://x.com/Khazix0918/status/2131536108823662964"
         }
       },
       {
-        "id": "aihot-4542ba481c12",
-        "title": "Nvidia 延迟提交的季报将更新风险因素从 3 项增至 11 项",
-        "summary": "Nvidia 延迟提交的季度文件将更新风险因素从 3 项增至 11 项。其中一项涉及 neocloud GPU 租赁伙伴，Nvidia 已承诺买下其无法外售的产能，该承诺与 11 月披露的最高 1180 亿美元担保并列，其中 1050 亿美元覆盖俄亥俄州一个与 OpenAI 关联园区的租约，Nvidia 称至今未付款。",
-        "source": "X：Rohan Paul (@rohanpaul_ai)",
-        "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-10T03:00:03.000Z",
+        "id": "aihot-khazix-8173fb63faf3",
+        "title": "从0到1速通 Google Antigravity：安装设置与 /swarm、/run-workflow 等进阶玩法攻略",
+        "summary": "作者基于近3周高频更新后的实际使用，发布 Google Antigravity 完全攻略，覆盖安装、界面设置、权限与额度，并演示 /grill-me、/swarm、/run-workflow、/boost、/teamwork、/browser、/automation 等命令。",
+        "source": "公众号：数字生命卡兹克",
+        "sourceId": "aihot-khazix",
+        "category": "tip",
+        "publishedAt": "2026-12-10T23:56:00.000Z",
         "links": {
-          "original": "https://x.com/rohanpaul_ai/status/2130860063015465419"
+          "original": "https://mp.weixin.qq.com/s/JQ46HMbVTNYuuIWl6LHPBQ"
         }
       },
       {
-        "id": "aihot-2c66bcd84d5b",
-        "title": "Epoch AI 分析 OpenAI 与 Anthropic 收入若持续增长，2027 年或达 5000 亿至 1 万亿美元",
-        "summary": "Epoch AI 客座文章提出模型：OpenAI 与 Anthropic 合并年化收入在 2026 年 9 月约 1200 亿美元（OpenAI 约 500 亿、Anthropic 约 700 亿），基准月增速约 10%，其间两次“解锁”式激增分别与编码和智能体相关。",
-        "source": "Epoch AI：Gradient Updates（RSS）",
+        "id": "aihot-5f1068e49fea",
+        "title": "OpenAI 开始向多档用户推送 GPT-6.3 Astra",
+        "summary": "OpenAI 宣布 GPT-6.3 Astra 今日开始在 ChatGPT Work 和 Codex 中向 Plus、Pro、Business、Enterprise 和 Edu 用户推送。API 中的 gpt-6.3-astra 是其迄今最快的前沿模型，定价与 GPT-6.2 Astra 相同。",
+        "source": "X：OpenAI (@OpenAI)",
         "sourceId": "aihot",
-        "category": "opinion",
-        "publishedAt": "2026-12-10T18:26:05.000Z",
+        "category": "ai-models",
+        "publishedAt": "2026-12-11T20:01:52.000Z",
         "links": {
-          "original": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth"
+          "original": "https://x.com/OpenAI/status/2131479599213351401"
         }
       }
     ],
     "creatorUpdates": [
       {
-        "id": "aihot-khazix-419b338dab57",
-        "title": "卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端里互相派活协同",
-        "summary": "作者开源了名为 Agent Cast 的 Skill（MIT 协议，地址 https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast），让用户在 Claude Code、Codex、Antigravity 等原有 Agent 客户端中用一句话调用其他 Agent 协同，无需切换窗口复制粘贴。",
-        "source": "公众号：数字生命卡兹克",
-        "sourceId": "aihot-khazix",
-        "category": "tip",
-        "publishedAt": "2026-12-09T23:56:00.000Z",
-        "links": {
-          "original": "https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g"
-        }
-      },
-      {
-        "id": "aihot-khazix-31ad0f4176da",
-        "title": "卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端内协同",
-        "summary": "作者开源了自己编写的 Agent 调度 Skill「Agent Cast」，MIT 协议，让用户在 Claude Code、Codex、Antigravity 等原有客户端里不切窗口即可调用其他 Agent 协同。",
-        "source": "X：卡兹克 (@Khazix0918)",
-        "sourceId": "aihot-khazix",
-        "category": "tip",
-        "publishedAt": "2026-12-10T03:37:07.000Z",
-        "links": {
-          "original": "https://x.com/Khazix0918/status/2130869392066126206"
-        }
-      },
-      {
-        "id": "aihot-khazix-62dca3874399",
-        "title": "极简Skill实现多Agent调度",
-        "summary": "作者开源了一个极简Skill，用于Agent调度，面向习惯官方Harness（如Claude、Antigravity、Codex）或觉得Orca、T3 Code等ADE产品学习成本高的普通用户。它功能不如ADE全面，但胜在方便简单，也能稳定支持WorkBuddy、MiniMax Code等国内Agent。",
+        "id": "aihot-khazix-ebd4302bb1b2",
+        "title": "GPT-6.3 Astra 两小时做太空电梯特效",
+        "summary": "以及GPT-6.3 Astra大人，花了两个小时，用Blender做出来的《流浪地球2》那经典的太空电梯特效...",
         "source": "X：卡兹克 (@Khazix0918)",
         "sourceId": "aihot-khazix",
         "category": "ai-products",
-        "publishedAt": "2026-12-10T07:12:02.000Z",
+        "publishedAt": "2026-12-11T23:46:25.000Z",
         "links": {
-          "original": "https://x.com/Khazix0918/status/2130923479755305402"
+          "original": "https://x.com/Khazix0918/status/2131536108823662964"
+        }
+      },
+      {
+        "id": "aihot-khazix-8173fb63faf3",
+        "title": "从0到1速通 Google Antigravity：安装设置与 /swarm、/run-workflow 等进阶玩法攻略",
+        "summary": "作者基于近3周高频更新后的实际使用，发布 Google Antigravity 完全攻略，覆盖安装、界面设置、权限与额度，并演示 /grill-me、/swarm、/run-workflow、/boost、/teamwork、/browser、/automation 等命令。",
+        "source": "公众号：数字生命卡兹克",
+        "sourceId": "aihot-khazix",
+        "category": "tip",
+        "publishedAt": "2026-12-10T23:56:00.000Z",
+        "links": {
+          "original": "https://mp.weixin.qq.com/s/JQ46HMbVTNYuuIWl6LHPBQ"
+        }
+      },
+      {
+        "id": "aihot-khazix-5f7c92a1e405",
+        "title": "从0到1速通 Google Antigravity 完全攻略",
+        "summary": "作者发布一篇 Google Antigravity 从安装配置到进阶玩法的完整教程，称其周活用户突破500万，最近近3周高频迭代后缓存机制大幅优化。",
+        "source": "X：卡兹克 (@Khazix0918)",
+        "sourceId": "aihot-khazix",
+        "category": "tip",
+        "publishedAt": "2026-12-11T02:21:59.000Z",
+        "links": {
+          "original": "https://x.com/Khazix0918/status/2131212874148393120"
         }
       }
     ],
     "officialUpdates": [
       {
-        "id": "openai-news-9d9f450ca306",
-        "title": "用 AI 重建分子结构",
-        "summary": "OpenAI 与 Ligo Biosciences 开发了 CryoAnalysisBench，用于测试 AI 完成 100 项冷冻电镜（cryo-EM）任务的表现。GPT-6.2 Astra 在一些较简单的分子结构任务中取得了与专家相当的结果。",
+        "id": "openai-news-0d8a944406ba",
+        "title": "Introducing GPT‑6.3 Astra",
+        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
         "source": "OpenAI News",
         "sourceId": "openai-news",
         "category": null,
-        "publishedAt": "2026-12-10T08:00:00.000Z",
+        "publishedAt": "2026-12-11T19:00:00.000Z",
         "links": {
-          "original": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+          "original": "https://openai.com/index/introducing-gpt-6-3-astra"
         }
       },
       {
-        "id": "openai-news-ca0712fea990",
-        "title": "投资旧金山",
-        "summary": "OpenAI 承诺向 Housing Accelerator Fund 提供最高 1 亿美元贷款，旨在帮助旧金山停滞的住房项目破土动工。",
+        "id": "openai-news-20ba597711e4",
+        "title": "Mozilla 如何利用 GPT-6 Cyber 发现 Firefox 的 146 个漏洞",
+        "summary": "Mozilla 表示，在使用 GPT-6 Cyber 进行约三周的测试后，发现了 Firefox 的 146 个漏洞。浏览器工程师会评估这些发现，并在修复方案推送给用户前进行审核。",
         "source": "OpenAI News",
         "sourceId": "openai-news",
         "category": null,
-        "publishedAt": "2026-12-10T15:00:00.000Z",
+        "publishedAt": "2026-12-11T00:00:00.000Z",
         "links": {
-          "original": "https://openai.com/index/investing-in-san-francisco-housing"
-        }
-      },
-      {
-        "id": "openai-news-e9ad5c8c9f52",
-        "title": "致敬人权捍卫者",
-        "summary": "值此世界人权日，OpenAI 分享了面向 AI 使用者人权捍卫者的资源，介绍如何保护账户安全、管理数据以及举报问题。",
-        "source": "OpenAI News",
-        "sourceId": "openai-news",
-        "category": null,
-        "publishedAt": "2026-12-10T14:00:00.000Z",
-        "links": {
-          "original": "https://openai.com/index/honoring-human-rights-defenders"
-        }
-      },
-      {
-        "id": "openai-news-d58d1d89a421",
-        "title": "澳大利亚用户的补充隐私信息",
-        "summary": "了解 OpenAI 的计算机程序可能会使用哪些个人信息，以便为澳大利亚用户管理账户并提供个性化服务。",
-        "source": "OpenAI News",
-        "sourceId": "openai-news",
-        "category": null,
-        "publishedAt": "2026-12-10T12:00:00.000Z",
-        "links": {
-          "original": "https://openai.com/policies/au-privacy-information"
+          "original": "https://openai.com/business/customer-stories/mozilla-firefox-security"
         }
       }
     ],
     "aihotPicks": [
       {
-        "id": "aihot-4542ba481c12",
-        "title": "Nvidia 延迟提交的季报将更新风险因素从 3 项增至 11 项",
-        "summary": "Nvidia 延迟提交的季度文件将更新风险因素从 3 项增至 11 项。其中一项涉及 neocloud GPU 租赁伙伴，Nvidia 已承诺买下其无法外售的产能，该承诺与 11 月披露的最高 1180 亿美元担保并列，其中 1050 亿美元覆盖俄亥俄州一个与 OpenAI 关联园区的租约，Nvidia 称至今未付款。",
-        "source": "X：Rohan Paul (@rohanpaul_ai)",
-        "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-10T03:00:03.000Z",
-        "links": {
-          "original": "https://x.com/rohanpaul_ai/status/2130860063015465419"
-        }
-      },
-      {
-        "id": "aihot-2c66bcd84d5b",
-        "title": "Epoch AI 分析 OpenAI 与 Anthropic 收入若持续增长，2027 年或达 5000 亿至 1 万亿美元",
-        "summary": "Epoch AI 客座文章提出模型：OpenAI 与 Anthropic 合并年化收入在 2026 年 9 月约 1200 亿美元（OpenAI 约 500 亿、Anthropic 约 700 亿），基准月增速约 10%，其间两次“解锁”式激增分别与编码和智能体相关。",
-        "source": "Epoch AI：Gradient Updates（RSS）",
-        "sourceId": "aihot",
-        "category": "opinion",
-        "publishedAt": "2026-12-10T18:26:05.000Z",
-        "links": {
-          "original": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth"
-        }
-      },
-      {
-        "id": "aihot-9cd29e732323",
-        "title": "Microsoft MAI Code 2.1 以 1/10 成本在 AA Coding Index 达到第 6 名，与 GPT 6.2 Astra 同分",
-        "summary": "Microsoft AI 宣布 MAI Code 2.1 在 Artificial Analysis Coding Agent Index 得分 53，排第 6，与 GPT 6.2 Astra 同分但每任务成本约为其 1/10，比 MAI Code 2 提升 14 分。该结果基于 GitHub Copilot CLI 测得，官方称即将通过 GitHub Copilot 和 Microsoft Foundry 向开发者开放。",
-        "source": "X：Microsoft AI (@MicrosoftAI)",
-        "sourceId": "aihot",
-        "category": "ai-models",
-        "publishedAt": "2026-12-10T16:12:45.000Z",
-        "links": {
-          "original": "https://x.com/MicrosoftAI/status/2131059553689280603"
-        }
-      },
-      {
-        "id": "aihot-4f2863a8984f",
-        "title": "CMU 推出 Safety Nudges 浏览器扩展，在 ChatGPT 和 Claude 对话中实时提示潜在风险",
-        "summary": "CMU 团队发布 Safety Nudges，一款 Chrome 扩展，用另一个提供商的外部 LLM 审查 ChatGPT 和 Claude 的对话，按 14 类风险（含过度自信、潜在幻觉、谄媚、拟人化语言、隐私风险）给出上下文警告、风险等级和证据片段。",
-        "source": "CMU：Machine Learning Blog",
-        "sourceId": "aihot",
-        "category": "paper",
-        "publishedAt": "2026-12-10T00:07:59.000Z",
-        "links": {
-          "original": "https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/"
-        }
-      },
-      {
-        "id": "aihot-c8ae139d20a5",
-        "title": "Claude Duet 结束研究预览，正式向 Pro、Max、Ultra 和 Team 订阅者开放",
-        "summary": "Anthropic 宣布 Claude Duet 正式结束研究预览，取消等待名单，向 Pro、Max、Ultra 和 Team 订阅者开放，支持 iOS、Android、Mac 和网页，暂不覆盖 EEA、英国和瑞士。相比预览版，正式版完成更多工作、减少打扰、与其他 Claude 产品整合更深、展示更多执行过程；发送邮件或购买等重要操作会先询问用户，但已排定的任务不会每次都问。",
-        "source": "Claude 应用发布说明",
+        "id": "aihot-ad1d81f6b3cc",
+        "title": "GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%",
+        "summary": "OpenRouter 宣布 OpenAI 的 GPT-6.3 Astra 上线，standard 和 fast 两种模式的服务速度比 GPT-6.2 Astra 快 25%。OpenAI 报告该模型 Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon 和 Claude Fable 5.2，并在 Vals Code Migration 上取得 89.6% 的新高。",
+        "source": "X：OpenRouter (@OpenRouter)",
         "sourceId": "aihot",
         "category": "ai-products",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
+        "publishedAt": "2026-12-11T19:18:54.000Z",
         "links": {
-          "original": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+          "original": "https://x.com/OpenRouter/status/2131468787677598086"
         }
       },
       {
-        "id": "aihot-ba06721e59a7",
-        "title": "英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本",
-        "summary": "英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片也不含其实质性部分。法院同时强调，若模型被证明存储了受版权作品，或预装在设备上进口，结果可能不同。",
+        "id": "aihot-5180ccf5804f",
+        "title": "GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出",
+        "summary": "Arena 宣布 OpenAI 的 GPT-6.3 Astra 已进入 Arena，用户可前往 Agent Arena 实测，分数稍后公布。Agent Arena 通过全球用户数百万个真实长程智能体任务评测模型，模型可调用网页搜索、文件系统和终端工具，排行榜用因果追踪方法按结果相对平均模型衡量表现。",
+        "source": "X：Arena (@arena)",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-11T19:14:36.000Z",
+        "links": {
+          "original": "https://x.com/arena/status/2131467704590856192"
+        }
+      },
+      {
+        "id": "aihot-5f1068e49fea",
+        "title": "OpenAI 开始向多档用户推送 GPT-6.3 Astra",
+        "summary": "OpenAI 宣布 GPT-6.3 Astra 今日开始在 ChatGPT Work 和 Codex 中向 Plus、Pro、Business、Enterprise 和 Edu 用户推送。API 中的 gpt-6.3-astra 是其迄今最快的前沿模型，定价与 GPT-6.2 Astra 相同。",
+        "source": "X：OpenAI (@OpenAI)",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-11T20:01:52.000Z",
+        "links": {
+          "original": "https://x.com/OpenAI/status/2131479599213351401"
+        }
+      },
+      {
+        "id": "aihot-83d72e112baa",
+        "title": "Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序",
+        "summary": "Ado Kukic 介绍 Claude Code 内置一个默认关闭的 computer-use MCP 服务器：运行 /mcp 启用 computer-use，再授予辅助功能与屏幕录制权限。Claude 会把它当作最后手段，调用顺序为 MCP server 优先，其次 Bash，再到 Chrome，最后才是屏幕操作。",
+        "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+        "sourceId": "aihot",
+        "category": "ai-products",
+        "publishedAt": "2026-12-11T19:00:02.000Z",
+        "links": {
+          "original": "https://x.com/adocomplete/status/2131464040316805185"
+        }
+      },
+      {
+        "id": "aihot-d5cb9116a3e8",
+        "title": "OpenAI 发布 GPT-6.3 Astra 系统卡：评估为生化能力 High 门槛",
+        "summary": "OpenAI 发布 GPT-6.3 Astra 系统卡，评估该模型与上一代 GPT-6.2 Astra 一样达到 Preparedness Framework 中生物与化学能力的 High 门槛，但未达到 Critical 门槛。",
+        "source": "OpenAI：部署安全与系统卡（网页）",
+        "sourceId": "aihot",
+        "category": "paper",
+        "publishedAt": "2026-12-11T07:00:00.000Z",
+        "links": {
+          "original": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+        }
+      },
+      {
+        "id": "aihot-0077325e2846",
+        "title": "AMD MOAT 项目用 AI 智能体完成 127 个 CUDA 项目向 ROCm 的移植",
+        "summary": "AMD 介绍 MOAT（Migration Orchestration via Automated Translation）项目，用 Claude Code 或 Codex 等 AI 编码智能体驱动 CUDA 到 HIP 的移植，截至 2026 年 11 月 30 日已完成 127 个移植，向上游提交 119 个 PR、合并 38 个。",
+        "source": "AMD ROCm 博客",
+        "sourceId": "aihot",
+        "category": "tip",
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "links": {
+          "original": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html"
+        }
+      },
+      {
+        "id": "aihot-d3a0b6f66920",
+        "title": "OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用",
+        "summary": "OpenAI 发布 GPT-6.3 Astra，称其在编码、视觉设计和专业工作上设定前沿，还能端到端构建包括视频在内的作品。Plus、Pro 和 Business 用户在同一套餐下可用量较 GPT-6.2 Astra 增加 3 倍。OpenClaw 转发了该公告并称用户现可在 OpenClaw 中试用 GPT-6.3 Astra。",
+        "source": "X：OpenClaw (@openclaw)",
+        "sourceId": "aihot",
+        "category": "ai-products",
+        "publishedAt": "2026-12-11T20:02:51.000Z",
+        "links": {
+          "original": "https://x.com/openclaw/status/2131479848019530056"
+        }
+      },
+      {
+        "id": "aihot-624ae0e7946d",
+        "title": "OpenAI 发布 GPT-6.3 Astra，可直接感知动态画面与声音",
+        "summary": "OpenAI 发布 GPT-6.3 Astra，首次可直接感知动态画面与声音，能将说话人语气变化或画外音与屏幕内容关联。通过批量处理视频帧降低 token 消耗，使分析更快更省，同时在视频和动画生成与编辑上有大幅提升。",
+        "source": "X：OpenAI (@OpenAI)",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-11T19:56:22.000Z",
+        "links": {
+          "original": "https://x.com/OpenAI/status/2131478217202823298"
+        }
+      },
+      {
+        "id": "aihot-75cc1dfb891d",
+        "title": "Anthropic 因内部 Model 7 触发预警阈值将自动化 AI 研究风险上调至 uncertain",
+        "summary": "Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的进展越过自动化 AI 研究的预警阈值，公司将相应灾难性风险评级从 low 上调至 uncertain。",
         "source": "The Decoder：AI News（RSS）",
         "sourceId": "aihot",
         "category": "industry",
-        "publishedAt": "2026-12-10T19:01:31.000Z",
+        "publishedAt": "2026-12-11T12:29:30.000Z",
         "links": {
-          "original": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+          "original": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
         }
       },
       {
-        "id": "aihot-08eaf4b09d9a",
-        "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
-        "summary": "Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。",
-        "source": "Google Blog：AI（RSS）",
-        "sourceId": "aihot",
-        "category": "ai-models",
-        "publishedAt": "2026-12-10T17:00:00.000Z",
-        "links": {
-          "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
-        }
-      },
-      {
-        "id": "aihot-4e1e1a3f0217",
-        "title": "Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络",
-        "summary": "Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。",
-        "source": "Google DeepMind：Blog（RSS）",
-        "sourceId": "aihot",
-        "category": "ai-models",
-        "publishedAt": "2026-12-10T13:59:25.000Z",
-        "links": {
-          "original": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-        }
-      },
-      {
-        "id": "aihot-c0d09453dee2",
-        "title": "美国众议院两项法案拟对开源权重模型实施KYC审查并限制权重发布",
-        "summary": "X用户Alexey Fateev称，美国众议院正推进两项针对开源权重AI的两党法案：一项要求平台对上传或下载特定开源AI模型的用户进行身份登记，另一项拟在相关机构出具认定后限制美国境内模型权重发布，并设有罚款条款。",
+        "id": "aihot-b929d1957b1b",
+        "title": "分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态",
+        "summary": "文章分析 12 月 9 日 Gottheimer 与 Moolenaar 公布的 TRACE Act：其“受关注外国实体”定义可涵盖部分模型及其微调、蒸馏、量化等衍生版本，Hugging Face 和 GitHub 需注册用户。文章用公开献金记录和政策往来梳理 TRACE Act 与 Anthropic 的联系，并评估其对开源模型用户的实际影响。",
         "source": "Hacker News：AI 热帖",
         "sourceId": "aihot",
         "category": "industry",
-        "publishedAt": "2026-12-10T09:25:06.000Z",
+        "publishedAt": "2026-12-11T11:20:28.000Z",
         "links": {
-          "original": "https://twitter.com/superalesha/status/2130956967006908910"
-        }
-      },
-      {
-        "id": "aihot-14fee7dbda94",
-        "title": "Ai2 与 Google Cloud 合作训练下一代 Olmo：72.6B 参数 MoE 模型用 3072 块 TPU v4 预训练 14 万亿 token",
-        "summary": "Ai2 与 Google Cloud 合作训练下一代 Olmo，这是一个总参数 72.6B、每 token 激活 4.1B 的混合专家模型，用单切片 3072 块 Cloud TPU v4 在 17.8 天内完成 14 万亿 token 预训练，初步评测表现与 Olmo 3 32B 相当或更好，训练计算量减少约 70%。",
-        "source": "Ai2 / Allen Institute for AI（RSS）",
-        "sourceId": "aihot",
-        "category": "paper",
-        "publishedAt": "2026-12-10T08:00:00.000Z",
-        "links": {
-          "original": "https://allenai.org/blog/google-cloud-neurips"
+          "original": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
         }
       }
     ]
