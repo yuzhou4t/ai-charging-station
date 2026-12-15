@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "service": "AI充电站日报",
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-14T23:55:05.329Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T23:55:05.441Z",
   "timezone": "Asia/Shanghai",
   "windowLabel": "过去 24 小时",
   "summary": {
-    "totalItems": 33,
+    "totalItems": 17,
     "mustRead": 5,
-    "creatorUpdates": 6,
-    "officialUpdates": 8,
+    "creatorUpdates": 1,
+    "officialUpdates": 5,
     "aihotPicks": 10,
     "sources": [
       {
@@ -24,7 +24,7 @@
         "name": "第四种黑猩猩CHIMP",
         "group": "creator",
         "status": "ok",
-        "itemCount": 1
+        "itemCount": 0
       },
       {
         "id": "bilibili-donquixote",
@@ -45,7 +45,7 @@
         "name": "卡兹克（AI HOT兜底）",
         "group": "creator",
         "status": "ok",
-        "itemCount": 5
+        "itemCount": 1
       },
       {
         "id": "claude-blog",
@@ -59,378 +59,282 @@
         "name": "OpenAI News",
         "group": "official",
         "status": "ok",
-        "itemCount": 5
+        "itemCount": 4
       },
       {
         "id": "langchain-blog",
         "name": "LangChain Blog",
         "group": "official",
         "status": "ok",
-        "itemCount": 3
+        "itemCount": 1
       },
       {
         "id": "aihot",
         "name": "AI HOT",
         "group": "aihot",
         "status": "ok",
-        "itemCount": 21
+        "itemCount": 13
       }
     ]
   },
   "sections": {
     "mustRead": [
       {
-        "id": "aihot-312b7c8417d0",
-        "title": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU",
-        "summary": "Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。",
-        "source": "X：Rohan Paul (@rohanpaul_ai)",
-        "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-14T00:16:17.000Z",
-        "links": {
-          "original": "https://x.com/rohanpaul_ai/status/2132268402618343702"
-        }
-      },
-      {
-        "id": "aihot-khazix-4b5933c48f55",
-        "title": "GPT-6.3 Astra 24小时3D建模实践",
-        "summary": "作者用GPT-6.3 Astra持续模式跑近24小时，生成圆明园、清明上河图、流浪地球2太空电梯三套完整Blender工程，消耗15亿Token。他指出有机建模仍是短板，但硬表面建模已近乎无难度，并认为大模型将吞噬垂直AI生成产品。",
+        "id": "aihot-khazix-916552807002",
+        "title": "为何我如此喜欢 GPT-6.3 Astra",
+        "summary": "作者认为 GPT-6.3 Astra 把视频与空间理解、Coding 和推理能力同时拉满，让他用三天时间做出圆明园 3D 重建等作品，并重新找回创作欲。他判断通用大模型会通过 Coding 接管数字生产流程，把一次性智能消耗沉淀为可复用资产，而 AI Slop 的核心问题是廉价生产转嫁为公共注意力成本。",
         "source": "X：卡兹克 (@Khazix0918)",
         "sourceId": "aihot-khazix",
-        "category": "tip",
-        "publishedAt": "2026-12-14T01:49:50.000Z",
+        "category": "opinion",
+        "publishedAt": "2026-12-15T04:01:18.000Z",
         "links": {
-          "original": "https://x.com/Khazix0918/status/2132291944424558742"
+          "original": "https://x.com/Khazix0918/status/2132687416939204944"
         }
       },
       {
-        "id": "aihot-khazix-e2489d8f72c7",
-        "title": "作者用GPT-6.3 Astra跑24小时，交付三套Blender工程",
-        "summary": "数字生命卡兹克展示用GPT-6.3 Astra持续迭代约24小时生成的三个3D项目：复原1860年被焚毁前的圆明园、重现《清明上河图》中的北宋汴京、复刻《流浪地球2》太空电梯。他称真正交付的是三套完整Blender工程，视频只是副产品，并为此搭建了本地加云端的6卡渲染矩阵。",
-        "source": "公众号：数字生命卡兹克",
-        "sourceId": "aihot-khazix",
-        "category": "tip",
-        "publishedAt": "2026-12-14T01:17:54.000Z",
+        "id": "langchain-blog-17b34596609c",
+        "title": "用 Deep Agents 和开放权重模型设计蛋白质结合体",
+        "summary": "运行 Kimi K3 和 GLM-5.3 的 Deep Agents 为五种疾病靶点设计了蛋白质结合体；在小型靶点上，其表现往往可与前沿闭源模型相匹敌。",
+        "source": "LangChain Blog",
+        "sourceId": "langchain-blog",
+        "category": null,
+        "publishedAt": "2026-12-15T21:09:23.000Z",
         "links": {
-          "original": "https://mp.weixin.qq.com/s/SfWJWb4JotCmONPz5g2N3g"
+          "original": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models"
         }
       },
       {
-        "id": "aihot-khazix-84e627caf20f",
-        "title": "用GPT-6.3 Astra复原圆明园4K影像",
-        "summary": "作者用GPT-6.3 Astra耗时24小时、消耗30亿Token、参考300多份历史资料，复原了被毁前的圆明园。成片92.5秒、2220帧、原生4K，从断壁残垣倒流至大水法喷涌、十二生肖报时与福海全景，所有画面均由模型通过代码搭建三维世界生成。",
-        "source": "X：卡兹克 (@Khazix0918)",
-        "sourceId": "aihot-khazix",
-        "category": "ai-products",
-        "publishedAt": "2026-12-14T00:45:20.000Z",
+        "id": "openai-news-3f8e00a82409",
+        "title": "动态怪异机器编程",
+        "summary": "OpenAI 使用 GPT-6 Cyber 和动态怪异机器编程评估了一项 NGINX HTTP/2 漏洞。一些缺陷可能比此前认为的更容易被稳定利用。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-12-15T18:00:00.000Z",
         "links": {
-          "original": "https://x.com/Khazix0918/status/2132275712455540912"
+          "original": "https://openai.com/index/dynamic-weird-machine-programming"
         }
       },
       {
-        "id": "aihot-khazix-8b39cbc7d1f7",
-        "title": "用GPT-6.3 Astra重建清明上河图",
-        "summary": "作者用GPT-6.3 Astra耗时24小时、消耗15亿Token，在三维世界中重建张择端《清明上河图》中的北宋汴京。成片60秒、1440帧，包含375个角色，从汴河舟船、虹桥人群到街边包子与铜钱细节均有呈现。",
-        "source": "X：卡兹克 (@Khazix0918)",
-        "sourceId": "aihot-khazix",
-        "category": "ai-products",
-        "publishedAt": "2026-12-14T01:16:36.000Z",
+        "id": "openai-news-67b263ecfb39",
+        "title": "Meesho 如何让 AI 自动批准低风险拉取请求",
+        "summary": "Meesho 的代码审查系统基于 GPT‑6.1 Sol 和 Codex SDK 构建，用于检查已证实的程序错误，并将风险较高的变更标记出来，交由人工审查。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-12-15T08:00:00.000Z",
         "links": {
-          "original": "https://x.com/Khazix0918/status/2132283582483996773"
+          "original": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+        }
+      },
+      {
+        "id": "openai-news-16cf5517d5bb",
+        "title": "AI 应用正在加速，企业间的差距也在扩大",
+        "summary": "2026 年，企业对 AI 的使用量增长了一倍以上，智能体也开始在各行各业普及。了解前沿企业如何与 AI 协作，以及如何为 2027 年的智能体企业做好准备。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-12-15T06:00:00.000Z",
+        "links": {
+          "original": "https://openai.com/index/enterprise-ai-in-2027"
         }
       }
     ],
     "creatorUpdates": [
       {
-        "id": "aihot-khazix-4b5933c48f55",
-        "title": "GPT-6.3 Astra 24小时3D建模实践",
-        "summary": "作者用GPT-6.3 Astra持续模式跑近24小时，生成圆明园、清明上河图、流浪地球2太空电梯三套完整Blender工程，消耗15亿Token。他指出有机建模仍是短板，但硬表面建模已近乎无难度，并认为大模型将吞噬垂直AI生成产品。",
-        "source": "X：卡兹克 (@Khazix0918)",
-        "sourceId": "aihot-khazix",
-        "category": "tip",
-        "publishedAt": "2026-12-14T01:49:50.000Z",
-        "links": {
-          "original": "https://x.com/Khazix0918/status/2132291944424558742"
-        }
-      },
-      {
-        "id": "aihot-khazix-e2489d8f72c7",
-        "title": "作者用GPT-6.3 Astra跑24小时，交付三套Blender工程",
-        "summary": "数字生命卡兹克展示用GPT-6.3 Astra持续迭代约24小时生成的三个3D项目：复原1860年被焚毁前的圆明园、重现《清明上河图》中的北宋汴京、复刻《流浪地球2》太空电梯。他称真正交付的是三套完整Blender工程，视频只是副产品，并为此搭建了本地加云端的6卡渲染矩阵。",
-        "source": "公众号：数字生命卡兹克",
-        "sourceId": "aihot-khazix",
-        "category": "tip",
-        "publishedAt": "2026-12-14T01:17:54.000Z",
-        "links": {
-          "original": "https://mp.weixin.qq.com/s/SfWJWb4JotCmONPz5g2N3g"
-        }
-      },
-      {
-        "id": "aihot-khazix-84e627caf20f",
-        "title": "用GPT-6.3 Astra复原圆明园4K影像",
-        "summary": "作者用GPT-6.3 Astra耗时24小时、消耗30亿Token、参考300多份历史资料，复原了被毁前的圆明园。成片92.5秒、2220帧、原生4K，从断壁残垣倒流至大水法喷涌、十二生肖报时与福海全景，所有画面均由模型通过代码搭建三维世界生成。",
-        "source": "X：卡兹克 (@Khazix0918)",
-        "sourceId": "aihot-khazix",
-        "category": "ai-products",
-        "publishedAt": "2026-12-14T00:45:20.000Z",
-        "links": {
-          "original": "https://x.com/Khazix0918/status/2132275712455540912"
-        }
-      },
-      {
-        "id": "aihot-khazix-8b39cbc7d1f7",
-        "title": "用GPT-6.3 Astra重建清明上河图",
-        "summary": "作者用GPT-6.3 Astra耗时24小时、消耗15亿Token，在三维世界中重建张择端《清明上河图》中的北宋汴京。成片60秒、1440帧，包含375个角色，从汴河舟船、虹桥人群到街边包子与铜钱细节均有呈现。",
-        "source": "X：卡兹克 (@Khazix0918)",
-        "sourceId": "aihot-khazix",
-        "category": "ai-products",
-        "publishedAt": "2026-12-14T01:16:36.000Z",
-        "links": {
-          "original": "https://x.com/Khazix0918/status/2132283582483996773"
-        }
-      },
-      {
-        "id": "bilibili-chimp-69888fb6fed5",
-        "title": "我用豆包工作手搓变形金刚 3D 网站",
-        "summary": "",
-        "source": "第四种黑猩猩CHIMP",
-        "sourceId": "bilibili-chimp",
-        "category": null,
-        "publishedAt": "2026-12-14T12:38:55.000Z",
-        "links": {
-          "original": "https://www.bilibili.com/video/BV17PCRz3ETG"
-        }
-      },
-      {
-        "id": "aihot-khazix-bc2c95753fe8",
-        "title": "人生成就+1。 造了一条微博热搜第一。。。 有的时候就是这样，你只顾去创作，这个世界总会在不经意间，在某个时刻，会奖励你的。 感谢大佬们的喜欢和支持！泪目了😭",
-        "summary": "人生成就+1。 造了一条微博热搜第一。。。 有的时候就是这样，你只顾去创作，这个世界总会在不经意间，在某个时刻，会奖励你的。 感谢大佬们的喜欢和支持！泪目了😭",
+        "id": "aihot-khazix-916552807002",
+        "title": "为何我如此喜欢 GPT-6.3 Astra",
+        "summary": "作者认为 GPT-6.3 Astra 把视频与空间理解、Coding 和推理能力同时拉满，让他用三天时间做出圆明园 3D 重建等作品，并重新找回创作欲。他判断通用大模型会通过 Coding 接管数字生产流程，把一次性智能消耗沉淀为可复用资产，而 AI Slop 的核心问题是廉价生产转嫁为公共注意力成本。",
         "source": "X：卡兹克 (@Khazix0918)",
         "sourceId": "aihot-khazix",
         "category": "opinion",
-        "publishedAt": "2026-12-14T07:19:03.000Z",
+        "publishedAt": "2026-12-15T04:01:18.000Z",
         "links": {
-          "original": "https://x.com/Khazix0918/status/2132374793999790576"
+          "original": "https://x.com/Khazix0918/status/2132687416939204944"
         }
       }
     ],
     "officialUpdates": [
       {
-        "id": "langchain-blog-b3a3d0b157c5",
-        "title": "介绍 Polly：你的 AI 智能体工程师",
-        "summary": "认识 Polly，LangSmith 中的 AI 智能体工程师。调试追踪记录、分析对话并优化提示词，助你更快打造更出色的智能体。",
+        "id": "langchain-blog-17b34596609c",
+        "title": "用 Deep Agents 和开放权重模型设计蛋白质结合体",
+        "summary": "运行 Kimi K3 和 GLM-5.3 的 Deep Agents 为五种疾病靶点设计了蛋白质结合体；在小型靶点上，其表现往往可与前沿闭源模型相匹敌。",
         "source": "LangChain Blog",
         "sourceId": "langchain-blog",
         "category": null,
-        "publishedAt": "2026-12-14T23:07:01.000Z",
+        "publishedAt": "2026-12-15T21:09:23.000Z",
         "links": {
-          "original": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer"
+          "original": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models"
         }
       },
       {
-        "id": "openai-news-30fc51c4f596",
-        "title": "保险能解决问题吗？",
-        "summary": "Dean Ball 探讨保险公司如何通过独立评估，为研究实验室内前沿 AI 智能体失控的风险定价。",
+        "id": "openai-news-3f8e00a82409",
+        "title": "动态怪异机器编程",
+        "summary": "OpenAI 使用 GPT-6 Cyber 和动态怪异机器编程评估了一项 NGINX HTTP/2 漏洞。一些缺陷可能比此前认为的更容易被稳定利用。",
         "source": "OpenAI News",
         "sourceId": "openai-news",
         "category": null,
-        "publishedAt": "2026-12-14T18:00:00.000Z",
+        "publishedAt": "2026-12-15T18:00:00.000Z",
         "links": {
-          "original": "https://openai.com/index/is-insurance-the-answer"
+          "original": "https://openai.com/index/dynamic-weird-machine-programming"
         }
       },
       {
-        "id": "langchain-blog-1dff288b5f6c",
-        "title": "Polly 已在 LangSmith 的所有工作场景中全面开放",
-        "summary": "Polly 与 LangSmith 的集成现已随处可用。调试复杂的智能体追踪记录、编写评估器、比较实验并即时获取洞见。",
-        "source": "LangChain Blog",
-        "sourceId": "langchain-blog",
-        "category": null,
-        "publishedAt": "2026-12-14T23:07:01.000Z",
-        "links": {
-          "original": "https://www.langchain.com/blog/polly-langsmith-ga"
-        }
-      },
-      {
-        "id": "openai-news-0e05db83d70c",
-        "title": "OpenAI 与 NORAD 为“NORAD 追踪圣诞老人”活动增添更多节日魔法",
-        "summary": "来 Holiday Workshop 体验 OpenAI 与 NORAD 带来的三项节日活动：为精灵换装、设计自己的玩具，或为经典节日故事加入个人创意。",
+        "id": "openai-news-67b263ecfb39",
+        "title": "Meesho 如何让 AI 自动批准低风险拉取请求",
+        "summary": "Meesho 的代码审查系统基于 GPT‑6.1 Sol 和 Codex SDK 构建，用于检查已证实的程序错误，并将风险较高的变更标记出来，交由人工审查。",
         "source": "OpenAI News",
         "sourceId": "openai-news",
         "category": null,
-        "publishedAt": "2026-12-14T20:00:00.000Z",
+        "publishedAt": "2026-12-15T08:00:00.000Z",
         "links": {
-          "original": "https://openai.com/index/norad-tracks-santa-2026"
+          "original": "https://openai.com/business/customer-stories/meesho-code-review-codex"
         }
       },
       {
-        "id": "langchain-blog-379c5c897316",
-        "title": "我们如何将 LangSmith Chat 重构为持久运行的智能体",
-        "summary": "我们将 LangSmith Chat 重构为持久运行的智能体。本文介绍了我们如何处理持续工作、身份、工具访问和评估，以及可供你借鉴的模式。",
-        "source": "LangChain Blog",
-        "sourceId": "langchain-blog",
-        "category": null,
-        "publishedAt": "2026-12-14T18:19:22.000Z",
-        "links": {
-          "original": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent"
-        }
-      },
-      {
-        "id": "openai-news-0d30db4fd60e",
-        "title": "认识 Skydive",
-        "summary": "Skydive 让 ChatGPT 能够实时查看并操作你的 Mac。你可以输入文字或语音下达指令，并在它执行任务时为其提供引导。",
+        "id": "openai-news-16cf5517d5bb",
+        "title": "AI 应用正在加速，企业间的差距也在扩大",
+        "summary": "2026 年，企业对 AI 的使用量增长了一倍以上，智能体也开始在各行各业普及。了解前沿企业如何与 AI 协作，以及如何为 2027 年的智能体企业做好准备。",
         "source": "OpenAI News",
         "sourceId": "openai-news",
         "category": null,
-        "publishedAt": "2026-12-14T18:00:00.000Z",
+        "publishedAt": "2026-12-15T06:00:00.000Z",
         "links": {
-          "original": "https://openai.com/index/meet-skydive"
+          "original": "https://openai.com/index/enterprise-ai-in-2027"
         }
       },
       {
-        "id": "openai-news-3be438cd353c",
-        "title": "在超级智能时代保有人类的理解力",
-        "summary": "OpenAI 阐述了如何确保 AI 研究由人类主导，以及为何不会追求完全递归式自我改进。",
+        "id": "openai-news-52d78a89ebd3",
+        "title": "判断力泡沫",
+        "summary": "Hemanth Asirvatham 和 Elliott Mokski 探讨了为何采纳建议的成本仍为人类判断力留下空间，即使面对超智能 AI 也是如此。",
         "source": "OpenAI News",
         "sourceId": "openai-news",
         "category": null,
-        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "publishedAt": "2026-12-15T18:00:00.000Z",
         "links": {
-          "original": "https://openai.com/index/preserving-human-understanding"
-        }
-      },
-      {
-        "id": "openai-news-1b793b7a2749",
-        "title": "在 CodeRabbit，设计师借助 Codex 将创意变为软件",
-        "summary": "从提交她的第一个拉取请求，到制作出深受客户喜爱的动画，Isabella Wang 借助 Codex 将设计一路推进到正式上线。",
-        "source": "OpenAI News",
-        "sourceId": "openai-news",
-        "category": null,
-        "publishedAt": "2026-12-14T00:00:00.000Z",
-        "links": {
-          "original": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+          "original": "https://openai.com/index/the-judgement-bubble"
         }
       }
     ],
     "aihotPicks": [
       {
-        "id": "aihot-312b7c8417d0",
-        "title": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU",
-        "summary": "Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。",
-        "source": "X：Rohan Paul (@rohanpaul_ai)",
+        "id": "aihot-8c80306cb9bc",
+        "title": "WorkBuddy 现已支持体验 GPT-6.3 Astra",
+        "summary": "WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra，并建议从一直卡在「快完成」状态的项目开始试用。其引用的 OpenAI 内容称 GPT-6.3 Astra 在编码、视觉设计和专业工作方面设定前沿水平，并面向 Plus、Pro、Business 用户在同等套餐下提供比 GPT-6.2 Astra 多 3 倍的用量。",
+        "source": "X：Tencent WorkBuddy (@WorkBuddy_AI)",
         "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-14T00:16:17.000Z",
+        "category": "ai-products",
+        "publishedAt": "2026-12-15T16:50:22.000Z",
         "links": {
-          "original": "https://x.com/rohanpaul_ai/status/2132268402618343702"
+          "original": "https://x.com/WorkBuddy_AI/status/2132880959481803040"
         }
       },
       {
-        "id": "aihot-2b530818b444",
-        "title": "ChatGPT 与 Codex 共用额度，官方说明订阅计划几项变化",
-        "summary": "ChatGPT 官方账号说明订阅计划要点：计划内所有模型仍可使用并可自行选择，ChatGPT 与 Codex 现在共用同一使用额度，即时文字聊天不限量且不计入额度，官方还将通过提升模型效率让额度更耐用。详情见帮助文档 https://help.openai.com/en/articles/20001733。",
+        "id": "aihot-48a140029345",
+        "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
+        "summary": "OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。",
+        "source": "Latent Space（RSS）",
+        "sourceId": "aihot",
+        "category": "ai-products",
+        "publishedAt": "2026-12-15T07:03:53.000Z",
+        "links": {
+          "original": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
+        }
+      },
+      {
+        "id": "aihot-7eaa01389ea7",
+        "title": "ChatGPT dotmail 向 Plus 用户开放，dot 可收发邮件代你处理任务",
+        "summary": "ChatGPT 宣布 dotmail 向 Plus 用户开放，Plus、Pro 和 Business 用户可让 dot 用自己的邮箱地址收发邮件、代发消息并回复任务。dot 收到他人邮件时只在获得用户许可或按事先指示行动，且始终自我介绍、默认把用户留在 cc，除非用户另行设置。",
         "source": "X：ChatGPT (@ChatGPT)",
         "sourceId": "aihot",
         "category": "ai-products",
-        "publishedAt": "2026-12-14T18:03:56.000Z",
+        "publishedAt": "2026-12-15T21:45:30.000Z",
         "links": {
-          "original": "https://x.com/ChatGPT/status/2132537085676732642"
+          "original": "https://x.com/ChatGPT/status/2132955232338424057"
         }
       },
       {
-        "id": "aihot-98bf2f9f6001",
-        "title": "Anthropic 前沿部署团队详解企业 Agent 生产级基础设施清单",
-        "summary": "Anthropic 前沿部署工程师发布实践文章，指出拖慢 Agent 项目的主要是周边基础设施而非模型本身。调研 15 位 FDE 中 14 位称开工时所需基础设施未就绪，有项目数据接入耗时约五个月、生产 MCP 服务器约两个月。",
-        "source": "Claude：Blog（网页）",
-        "sourceId": "aihot",
-        "category": "tip",
-        "publishedAt": "2026-12-14T00:00:00.000Z",
-        "links": {
-          "original": "https://claude.com/blog/dont-let-infrastructure-slow-down-your-agent-build"
-        }
-      },
-      {
-        "id": "aihot-796569fecc7c",
-        "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频",
-        "summary": "可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及 MCP、CLI 支持。模型单次可生成最长 45 秒视频，提示词最多支持 16,000 token，并新增 480p 低成本草稿模式、18 种新语言的对话支持，以及随剧情演进的立体声音乐生成。",
-        "source": "X：可灵 Kling AI (@Kling_ai)",
+        "id": "aihot-a6b9e9957dd6",
+        "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
+        "summary": "Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。",
+        "source": "Google Blog：AI（RSS）",
         "sourceId": "aihot",
         "category": "ai-models",
-        "publishedAt": "2026-12-14T15:01:14.000Z",
+        "publishedAt": "2026-12-15T18:00:00.000Z",
         "links": {
-          "original": "https://x.com/Kling_ai/status/2132491106470564172"
+          "original": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
         }
       },
       {
-        "id": "aihot-673dd71a5e78",
-        "title": "Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务",
-        "summary": "Google 开始在美国、加拿大、澳大利亚和韩国的 Android、iOS、macOS、Windows 和网页端推出新的 Gemini agent，明年年初将扩展到更多国家。",
+        "id": "aihot-245c1d49a1b0",
+        "title": "开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭",
+        "summary": "软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。",
         "source": "The Decoder：AI News（RSS）",
         "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-14T18:52:49.000Z",
+        "category": "industry",
+        "publishedAt": "2026-12-15T11:37:14.000Z",
         "links": {
-          "original": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
+          "original": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/"
         }
       },
       {
-        "id": "aihot-94c7d6aa02cf",
-        "title": "OpenAI 的 Chat 与 Work 本周合并，GPT-6.3 Astra 进入 Chat",
-        "summary": "OpenAI 员工 Tibo 宣布 Chat 与 Work 本周合并，并感谢早期试用者的反馈。合并同时意味着 GPT-6.3 Astra 将进入 Chat，作者还在询问下一步应简化什么。",
-        "source": "X：Tibo (@thsottiaux)",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-14T18:16:54.000Z",
-        "links": {
-          "original": "https://x.com/thsottiaux/status/2132540349994438860"
-        }
-      },
-      {
-        "id": "aihot-1b0be79fa675",
-        "title": "ChatGPT 合并 Chat 与 Work 为统一体验，Instant 支持自动启用更高推理",
-        "summary": "ChatGPT 官方宣布 Chat 与 Work 合并为一个简化体验，用户可在同一对话中从快速提问到建站、做幻灯片或完成网页任务。Instant 模式会对复杂任务自动使用更高推理，可用滑块调整思考深度；更高推理下任意模型可使用内置浏览器并在云端创建或编辑文件。今日起向 Pro 用户推出，本周稍后覆盖 Plus 和 Business 用户，支持移动端、网页和桌面端。",
-        "source": "X：ChatGPT (@ChatGPT)",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-14T18:03:56.000Z",
-        "links": {
-          "original": "https://x.com/ChatGPT/status/2132537083780825269"
-        }
-      },
-      {
-        "id": "aihot-433f30198131",
-        "title": "Gemini 应用上线 Agent 优先的新体验",
-        "summary": "Logan Kilpatrick 宣布 Gemini 应用上线全新的 Agent 优先体验。新体验支持在单一连续会话线程中使用 Gemini、通过 iMessage 集成访问，以及基于个人上下文主动推送提醒。作者称已使用数周，感觉像魔法。",
-        "source": "X：Logan Kilpatrick (@OfficialLoganK)",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-14T17:34:58.000Z",
-        "links": {
-          "original": "https://x.com/OfficialLoganK/status/2132529795909259707"
-        }
-      },
-      {
-        "id": "aihot-42de38ae25ca",
-        "title": "Suno 发布 v6.1 和 v6.1-wild 音乐模型",
-        "summary": "Suno 向订阅用户推出 v6.1，并在其基础上提供探索空间更大的 v6.1-wild，两个模型都基于与 WMG、BMG 和 Believe 合作开发的 v6 构建。v6.1 针对社区反馈改进了长歌曲的保真度和人声清晰度，减少 stem 串音，更好地遵循长提示词、MIDI 条件输入和括号中的 production cues；v6.1-wild 则在器乐、音色和旋律上变化更多，更适合边缘曲风。",
-        "source": "Suno：Blog（网页）",
+        "id": "aihot-d66291b06aba",
+        "title": "Google DeepMind 发布 Gemini Decision 2 决策模型",
+        "summary": "Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。",
+        "source": "Google DeepMind：Blog（RSS）",
         "sourceId": "aihot",
         "category": "ai-models",
-        "publishedAt": "2026-12-14T16:53:00.000Z",
+        "publishedAt": "2026-12-15T09:55:26.000Z",
         "links": {
-          "original": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration"
+          "original": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
         }
       },
       {
-        "id": "aihot-552ca4b8d859",
-        "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
-        "summary": "Google 宣布在 Android 和 iOS 的 Gemini Live 中推出新的智能体能力，面向 70+ 语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为 Docs、Sheets 或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由 Gemini 继续代办。",
-        "source": "X：Google (@Google)",
+        "id": "aihot-b2e662b682a2",
+        "title": "Claude Science 并入 Claude 网页和桌面端",
+        "summary": "Anthropic 将 Claude Science 从独立应用并入 Claude 网页和桌面端，支持检索科学数据库、在自己算力集群上运行数小时分析和 GPU 任务，并生成附带代码的可复现图表。",
+        "source": "Claude：Blog（网页）",
         "sourceId": "aihot",
         "category": "ai-products",
-        "publishedAt": "2026-12-14T17:10:13.000Z",
+        "publishedAt": "2026-12-15T00:00:00.000Z",
         "links": {
-          "original": "https://x.com/Google/status/2132523568323870951"
+          "original": "https://claude.com/blog/claude-science-easier-to-use-and-share"
+        }
+      },
+      {
+        "id": "aihot-8e9a989620c6",
+        "title": "Google 展示 Gemini 4 在 Antigravity 中加速科学研究的用法与案例",
+        "summary": "Google DeepMind 介绍了科学家如何用 Antigravity 中的 Gemini 4 加速科研，涵盖量子计算、蛋白质设计和开源模拟等案例。",
+        "source": "Google Blog：AI（RSS）",
+        "sourceId": "aihot",
+        "category": "paper",
+        "publishedAt": "2026-12-15T17:30:00.000Z",
+        "links": {
+          "original": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+        }
+      },
+      {
+        "id": "aihot-8def778cf702",
+        "title": "Nvidia 据报道暂停向中国出口部分 AI 芯片",
+        "summary": "据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。",
+        "source": "TechCrunch：AI（RSS）",
+        "sourceId": "aihot",
+        "category": "industry",
+        "publishedAt": "2026-12-15T15:11:14.000Z",
+        "links": {
+          "original": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        }
+      },
+      {
+        "id": "aihot-34967adbe587",
+        "title": "千问随 Apple 智能在中国正式上线，用户可经 Siri 调用",
+        "summary": "12月15日 Apple 智能在中国正式上线，支持符合条件的 iPhone、iPad 和 Mac 机型，用户可通过 Siri 调用阿里巴巴千问提问并直接获取答案，也可通过视觉智能询问照片或眼前物品相关问题。用户在系统设置中启用千问后可用已有账户或“通过 Apple 登录”，系统发送问题、照片或文档前会先征得同意；写作工具支持起草文字和生成图片，点击回答中的千问图标可在千问 App 继续对话。",
+        "source": "公众号：千问APP（阿里）",
+        "sourceId": "aihot",
+        "category": "industry",
+        "publishedAt": "2026-12-15T01:15:07.000Z",
+        "links": {
+          "original": "https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw"
         }
       }
     ]
