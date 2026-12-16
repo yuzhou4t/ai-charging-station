@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "service": "AI充电站日报",
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-15T23:55:05.441Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T23:55:05.029Z",
   "timezone": "Asia/Shanghai",
   "windowLabel": "过去 24 小时",
   "summary": {
-    "totalItems": 17,
+    "totalItems": 22,
     "mustRead": 5,
-    "creatorUpdates": 1,
+    "creatorUpdates": 2,
     "officialUpdates": 5,
     "aihotPicks": 10,
     "sources": [
@@ -45,296 +45,308 @@
         "name": "卡兹克（AI HOT兜底）",
         "group": "creator",
         "status": "ok",
-        "itemCount": 1
+        "itemCount": 2
       },
       {
         "id": "claude-blog",
         "name": "Claude Blog",
         "group": "official",
         "status": "ok",
-        "itemCount": 0
+        "itemCount": 1
       },
       {
         "id": "openai-news",
         "name": "OpenAI News",
         "group": "official",
         "status": "ok",
-        "itemCount": 4
+        "itemCount": 2
       },
       {
         "id": "langchain-blog",
         "name": "LangChain Blog",
         "group": "official",
         "status": "ok",
-        "itemCount": 1
+        "itemCount": 2
       },
       {
         "id": "aihot",
         "name": "AI HOT",
         "group": "aihot",
         "status": "ok",
-        "itemCount": 13
+        "itemCount": 16
       }
     ]
   },
   "sections": {
     "mustRead": [
       {
-        "id": "aihot-khazix-916552807002",
-        "title": "为何我如此喜欢 GPT-6.3 Astra",
-        "summary": "作者认为 GPT-6.3 Astra 把视频与空间理解、Coding 和推理能力同时拉满，让他用三天时间做出圆明园 3D 重建等作品，并重新找回创作欲。他判断通用大模型会通过 Coding 接管数字生产流程，把一次性智能消耗沉淀为可复用资产，而 AI Slop 的核心问题是廉价生产转嫁为公共注意力成本。",
+        "id": "aihot-khazix-5b7c35a2f10c",
+        "title": "卡兹克分享 GPT-6.3 Astra 的5种多模态实测玩法",
+        "summary": "作者整理了自己团队实测有效的 GPT-6.3 Astra 5种多模态玩法，包括信息还原、视频解说、视频二创、音乐拆解和配音。文中案例显示模型可原生理解视频音频，如通过碎纸照片41分钟还原文件、为樊振东对张本智和的比赛配解说、用空气弹琴配钢琴伴奏等。",
         "source": "X：卡兹克 (@Khazix0918)",
         "sourceId": "aihot-khazix",
-        "category": "opinion",
-        "publishedAt": "2026-12-15T04:01:18.000Z",
+        "category": "tip",
+        "publishedAt": "2026-12-16T00:40:20.000Z",
         "links": {
-          "original": "https://x.com/Khazix0918/status/2132687416939204944"
+          "original": "https://x.com/Khazix0918/status/2132999229400572065"
         }
       },
       {
-        "id": "langchain-blog-17b34596609c",
-        "title": "用 Deep Agents 和开放权重模型设计蛋白质结合体",
-        "summary": "运行 Kimi K3 和 GLM-5.3 的 Deep Agents 为五种疾病靶点设计了蛋白质结合体；在小型靶点上，其表现往往可与前沿闭源模型相匹敌。",
+        "id": "aihot-khazix-04997b61a771",
+        "title": "实测分享 GPT-6.3 Astra 的 5 种多模态玩法，从笔迹还原到自动配音",
+        "summary": "作者团队实测整理 GPT-6.3 Astra 原生视频与音频理解能力的 5 种玩法，包括动作还原笔迹与碎纸复原、比赛与电影解说、视频二创混剪、音乐声部拆解和人声配音编曲。文中案例包括樊振东对张本智和比赛的自动解说、41 分钟拼出碎纸简历等，多数实测有效但配音稳定性仍有不足。",
+        "source": "公众号：数字生命卡兹克",
+        "sourceId": "aihot-khazix",
+        "category": "tip",
+        "publishedAt": "2026-12-15T23:56:00.000Z",
+        "links": {
+          "original": "https://mp.weixin.qq.com/s/R4OlnD1vV3ZhqfVGsX_7QQ"
+        }
+      },
+      {
+        "id": "openai-news-d329a5a8f10b",
+        "title": "德国电信如何将对话转化为连接",
+        "summary": "了解德国电信如何利用 OpenAI 模型和 Codex，在电话通话中实现实时 AI 翻译，打破语言障碍并加速创新。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "links": {
+          "original": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+        }
+      },
+      {
+        "id": "langchain-blog-500619699725",
+        "title": "我们如何构建 raven-1 来评估百万 token 级智能体轨迹",
+        "summary": "raven-1 将一个 7000 万参数的投影模型与一个经过剪枝的混合专家决策模型结合起来，以较低成本评估最长达 500 万 token 的轨迹。",
         "source": "LangChain Blog",
         "sourceId": "langchain-blog",
         "category": null,
-        "publishedAt": "2026-12-15T21:09:23.000Z",
+        "publishedAt": "2026-12-16T20:03:54.000Z",
         "links": {
-          "original": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models"
+          "original": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
         }
       },
       {
-        "id": "openai-news-3f8e00a82409",
-        "title": "动态怪异机器编程",
-        "summary": "OpenAI 使用 GPT-6 Cyber 和动态怪异机器编程评估了一项 NGINX HTTP/2 漏洞。一些缺陷可能比此前认为的更容易被稳定利用。",
-        "source": "OpenAI News",
-        "sourceId": "openai-news",
+        "id": "langchain-blog-96f57610ce30",
+        "title": "raven-1：用于评估智能体轨迹的模型",
+        "summary": "raven-1 可评估跨越数百万 token 的智能体轨迹，准确率达到 Opus 5.5 的 90%，成本仅为其 1/450，并会指出支撑每个答案的证据。",
+        "source": "LangChain Blog",
+        "sourceId": "langchain-blog",
         "category": null,
-        "publishedAt": "2026-12-15T18:00:00.000Z",
+        "publishedAt": "2026-12-16T18:58:50.000Z",
         "links": {
-          "original": "https://openai.com/index/dynamic-weird-machine-programming"
-        }
-      },
-      {
-        "id": "openai-news-67b263ecfb39",
-        "title": "Meesho 如何让 AI 自动批准低风险拉取请求",
-        "summary": "Meesho 的代码审查系统基于 GPT‑6.1 Sol 和 Codex SDK 构建，用于检查已证实的程序错误，并将风险较高的变更标记出来，交由人工审查。",
-        "source": "OpenAI News",
-        "sourceId": "openai-news",
-        "category": null,
-        "publishedAt": "2026-12-15T08:00:00.000Z",
-        "links": {
-          "original": "https://openai.com/business/customer-stories/meesho-code-review-codex"
-        }
-      },
-      {
-        "id": "openai-news-16cf5517d5bb",
-        "title": "AI 应用正在加速，企业间的差距也在扩大",
-        "summary": "2026 年，企业对 AI 的使用量增长了一倍以上，智能体也开始在各行各业普及。了解前沿企业如何与 AI 协作，以及如何为 2027 年的智能体企业做好准备。",
-        "source": "OpenAI News",
-        "sourceId": "openai-news",
-        "category": null,
-        "publishedAt": "2026-12-15T06:00:00.000Z",
-        "links": {
-          "original": "https://openai.com/index/enterprise-ai-in-2027"
+          "original": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
         }
       }
     ],
     "creatorUpdates": [
       {
-        "id": "aihot-khazix-916552807002",
-        "title": "为何我如此喜欢 GPT-6.3 Astra",
-        "summary": "作者认为 GPT-6.3 Astra 把视频与空间理解、Coding 和推理能力同时拉满，让他用三天时间做出圆明园 3D 重建等作品，并重新找回创作欲。他判断通用大模型会通过 Coding 接管数字生产流程，把一次性智能消耗沉淀为可复用资产，而 AI Slop 的核心问题是廉价生产转嫁为公共注意力成本。",
+        "id": "aihot-khazix-5b7c35a2f10c",
+        "title": "卡兹克分享 GPT-6.3 Astra 的5种多模态实测玩法",
+        "summary": "作者整理了自己团队实测有效的 GPT-6.3 Astra 5种多模态玩法，包括信息还原、视频解说、视频二创、音乐拆解和配音。文中案例显示模型可原生理解视频音频，如通过碎纸照片41分钟还原文件、为樊振东对张本智和的比赛配解说、用空气弹琴配钢琴伴奏等。",
         "source": "X：卡兹克 (@Khazix0918)",
         "sourceId": "aihot-khazix",
-        "category": "opinion",
-        "publishedAt": "2026-12-15T04:01:18.000Z",
+        "category": "tip",
+        "publishedAt": "2026-12-16T00:40:20.000Z",
         "links": {
-          "original": "https://x.com/Khazix0918/status/2132687416939204944"
+          "original": "https://x.com/Khazix0918/status/2132999229400572065"
+        }
+      },
+      {
+        "id": "aihot-khazix-04997b61a771",
+        "title": "实测分享 GPT-6.3 Astra 的 5 种多模态玩法，从笔迹还原到自动配音",
+        "summary": "作者团队实测整理 GPT-6.3 Astra 原生视频与音频理解能力的 5 种玩法，包括动作还原笔迹与碎纸复原、比赛与电影解说、视频二创混剪、音乐声部拆解和人声配音编曲。文中案例包括樊振东对张本智和比赛的自动解说、41 分钟拼出碎纸简历等，多数实测有效但配音稳定性仍有不足。",
+        "source": "公众号：数字生命卡兹克",
+        "sourceId": "aihot-khazix",
+        "category": "tip",
+        "publishedAt": "2026-12-15T23:56:00.000Z",
+        "links": {
+          "original": "https://mp.weixin.qq.com/s/R4OlnD1vV3ZhqfVGsX_7QQ"
         }
       }
     ],
     "officialUpdates": [
       {
-        "id": "langchain-blog-17b34596609c",
-        "title": "用 Deep Agents 和开放权重模型设计蛋白质结合体",
-        "summary": "运行 Kimi K3 和 GLM-5.3 的 Deep Agents 为五种疾病靶点设计了蛋白质结合体；在小型靶点上，其表现往往可与前沿闭源模型相匹敌。",
+        "id": "openai-news-d329a5a8f10b",
+        "title": "德国电信如何将对话转化为连接",
+        "summary": "了解德国电信如何利用 OpenAI 模型和 Codex，在电话通话中实现实时 AI 翻译，打破语言障碍并加速创新。",
+        "source": "OpenAI News",
+        "sourceId": "openai-news",
+        "category": null,
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "links": {
+          "original": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+        }
+      },
+      {
+        "id": "langchain-blog-500619699725",
+        "title": "我们如何构建 raven-1 来评估百万 token 级智能体轨迹",
+        "summary": "raven-1 将一个 7000 万参数的投影模型与一个经过剪枝的混合专家决策模型结合起来，以较低成本评估最长达 500 万 token 的轨迹。",
         "source": "LangChain Blog",
         "sourceId": "langchain-blog",
         "category": null,
-        "publishedAt": "2026-12-15T21:09:23.000Z",
+        "publishedAt": "2026-12-16T20:03:54.000Z",
         "links": {
-          "original": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models"
+          "original": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
         }
       },
       {
-        "id": "openai-news-3f8e00a82409",
-        "title": "动态怪异机器编程",
-        "summary": "OpenAI 使用 GPT-6 Cyber 和动态怪异机器编程评估了一项 NGINX HTTP/2 漏洞。一些缺陷可能比此前认为的更容易被稳定利用。",
-        "source": "OpenAI News",
-        "sourceId": "openai-news",
+        "id": "langchain-blog-96f57610ce30",
+        "title": "raven-1：用于评估智能体轨迹的模型",
+        "summary": "raven-1 可评估跨越数百万 token 的智能体轨迹，准确率达到 Opus 5.5 的 90%，成本仅为其 1/450，并会指出支撑每个答案的证据。",
+        "source": "LangChain Blog",
+        "sourceId": "langchain-blog",
         "category": null,
-        "publishedAt": "2026-12-15T18:00:00.000Z",
+        "publishedAt": "2026-12-16T18:58:50.000Z",
         "links": {
-          "original": "https://openai.com/index/dynamic-weird-machine-programming"
+          "original": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
         }
       },
       {
-        "id": "openai-news-67b263ecfb39",
-        "title": "Meesho 如何让 AI 自动批准低风险拉取请求",
-        "summary": "Meesho 的代码审查系统基于 GPT‑6.1 Sol 和 Codex SDK 构建，用于检查已证实的程序错误，并将风险较高的变更标记出来，交由人工审查。",
+        "id": "openai-news-150b0129b334",
+        "title": "Brex 如何测试 Daybreak 以加快安全审查",
+        "summary": "Brex 正在应用安全领域测试 Daybreak。该公司信任平台主管分享了工程师在早期审查中如何确定警报优先级的经验。",
         "source": "OpenAI News",
         "sourceId": "openai-news",
         "category": null,
-        "publishedAt": "2026-12-15T08:00:00.000Z",
+        "publishedAt": "2026-12-16T00:00:00.000Z",
         "links": {
-          "original": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+          "original": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
         }
       },
       {
-        "id": "openai-news-16cf5517d5bb",
-        "title": "AI 应用正在加速，企业间的差距也在扩大",
-        "summary": "2026 年，企业对 AI 的使用量增长了一倍以上，智能体也开始在各行各业普及。了解前沿企业如何与 AI 协作，以及如何为 2027 年的智能体企业做好准备。",
-        "source": "OpenAI News",
-        "sourceId": "openai-news",
+        "id": "claude-blog-316d931c1ecf",
+        "title": "文章｜2026 年 12 月 16 日｜重新思考 Claude Code 最佳实践",
+        "summary": "我们的最佳实践已从提示词转向环境配置。以下介绍如何设置长时间运行的会话，使其更安全、始终专注于任务，并最终生成能通过检查的代码。Claude Code（在新标签页中打开）",
+        "source": "Claude Blog",
+        "sourceId": "claude-blog",
         "category": null,
-        "publishedAt": "2026-12-15T06:00:00.000Z",
+        "publishedAt": null,
         "links": {
-          "original": "https://openai.com/index/enterprise-ai-in-2027"
-        }
-      },
-      {
-        "id": "openai-news-52d78a89ebd3",
-        "title": "判断力泡沫",
-        "summary": "Hemanth Asirvatham 和 Elliott Mokski 探讨了为何采纳建议的成本仍为人类判断力留下空间，即使面对超智能 AI 也是如此。",
-        "source": "OpenAI News",
-        "sourceId": "openai-news",
-        "category": null,
-        "publishedAt": "2026-12-15T18:00:00.000Z",
-        "links": {
-          "original": "https://openai.com/index/the-judgement-bubble"
+          "original": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
         }
       }
     ],
     "aihotPicks": [
       {
-        "id": "aihot-8c80306cb9bc",
-        "title": "WorkBuddy 现已支持体验 GPT-6.3 Astra",
-        "summary": "WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra，并建议从一直卡在「快完成」状态的项目开始试用。其引用的 OpenAI 内容称 GPT-6.3 Astra 在编码、视觉设计和专业工作方面设定前沿水平，并面向 Plus、Pro、Business 用户在同等套餐下提供比 GPT-6.2 Astra 多 3 倍的用量。",
-        "source": "X：Tencent WorkBuddy (@WorkBuddy_AI)",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-15T16:50:22.000Z",
-        "links": {
-          "original": "https://x.com/WorkBuddy_AI/status/2132880959481803040"
-        }
-      },
-      {
-        "id": "aihot-48a140029345",
-        "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
-        "summary": "OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。",
-        "source": "Latent Space（RSS）",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-15T07:03:53.000Z",
-        "links": {
-          "original": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
-        }
-      },
-      {
-        "id": "aihot-7eaa01389ea7",
-        "title": "ChatGPT dotmail 向 Plus 用户开放，dot 可收发邮件代你处理任务",
-        "summary": "ChatGPT 宣布 dotmail 向 Plus 用户开放，Plus、Pro 和 Business 用户可让 dot 用自己的邮箱地址收发邮件、代发消息并回复任务。dot 收到他人邮件时只在获得用户许可或按事先指示行动，且始终自我介绍、默认把用户留在 cc，除非用户另行设置。",
-        "source": "X：ChatGPT (@ChatGPT)",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-15T21:45:30.000Z",
-        "links": {
-          "original": "https://x.com/ChatGPT/status/2132955232338424057"
-        }
-      },
-      {
-        "id": "aihot-a6b9e9957dd6",
-        "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
-        "summary": "Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。",
-        "source": "Google Blog：AI（RSS）",
-        "sourceId": "aihot",
-        "category": "ai-models",
-        "publishedAt": "2026-12-15T18:00:00.000Z",
-        "links": {
-          "original": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-        }
-      },
-      {
-        "id": "aihot-245c1d49a1b0",
-        "title": "开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭",
-        "summary": "软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。",
-        "source": "The Decoder：AI News（RSS）",
-        "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-15T11:37:14.000Z",
-        "links": {
-          "original": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/"
-        }
-      },
-      {
-        "id": "aihot-d66291b06aba",
-        "title": "Google DeepMind 发布 Gemini Decision 2 决策模型",
-        "summary": "Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。",
-        "source": "Google DeepMind：Blog（RSS）",
-        "sourceId": "aihot",
-        "category": "ai-models",
-        "publishedAt": "2026-12-15T09:55:26.000Z",
-        "links": {
-          "original": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
-        }
-      },
-      {
-        "id": "aihot-b2e662b682a2",
-        "title": "Claude Science 并入 Claude 网页和桌面端",
-        "summary": "Anthropic 将 Claude Science 从独立应用并入 Claude 网页和桌面端，支持检索科学数据库、在自己算力集群上运行数小时分析和 GPU 任务，并生成附带代码的可复现图表。",
-        "source": "Claude：Blog（网页）",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-15T00:00:00.000Z",
-        "links": {
-          "original": "https://claude.com/blog/claude-science-easier-to-use-and-share"
-        }
-      },
-      {
-        "id": "aihot-8e9a989620c6",
-        "title": "Google 展示 Gemini 4 在 Antigravity 中加速科学研究的用法与案例",
-        "summary": "Google DeepMind 介绍了科学家如何用 Antigravity 中的 Gemini 4 加速科研，涵盖量子计算、蛋白质设计和开源模拟等案例。",
-        "source": "Google Blog：AI（RSS）",
-        "sourceId": "aihot",
-        "category": "paper",
-        "publishedAt": "2026-12-15T17:30:00.000Z",
-        "links": {
-          "original": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-        }
-      },
-      {
-        "id": "aihot-8def778cf702",
-        "title": "Nvidia 据报道暂停向中国出口部分 AI 芯片",
-        "summary": "据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。",
+        "id": "aihot-04d95fce42c8",
+        "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+        "summary": "四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。",
         "source": "TechCrunch：AI（RSS）",
         "sourceId": "aihot",
         "category": "industry",
-        "publishedAt": "2026-12-15T15:11:14.000Z",
+        "publishedAt": "2026-12-16T20:48:54.000Z",
         "links": {
-          "original": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+          "original": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
         }
       },
       {
-        "id": "aihot-34967adbe587",
-        "title": "千问随 Apple 智能在中国正式上线，用户可经 Siri 调用",
-        "summary": "12月15日 Apple 智能在中国正式上线，支持符合条件的 iPhone、iPad 和 Mac 机型，用户可通过 Siri 调用阿里巴巴千问提问并直接获取答案，也可通过视觉智能询问照片或眼前物品相关问题。用户在系统设置中启用千问后可用已有账户或“通过 Apple 登录”，系统发送问题、照片或文档前会先征得同意；写作工具支持起草文字和生成图片，点击回答中的千问图标可在千问 App 继续对话。",
-        "source": "公众号：千问APP（阿里）",
+        "id": "aihot-65bed4ccd226",
+        "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
+        "summary": "Anthropic 开发者关系团队 Ado Kukic 演示 Claude Code 的新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。之后最长七天内持续跟进，修复红掉的检查、解决冲突并回复审阅者，用户只需按下合并。",
+        "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+        "sourceId": "aihot",
+        "category": "ai-products",
+        "publishedAt": "2026-12-16T19:00:02.000Z",
+        "links": {
+          "original": "https://x.com/adocomplete/status/2133275980990914957"
+        }
+      },
+      {
+        "id": "aihot-f1450722ce57",
+        "title": "实测 OpenAI Skydive：语音操控桌面、额度成本与省额度用法",
+        "summary": "作者实测 OpenAI 新推出的桌面操作功能 Skydive，全程不碰键鼠完成改错字、刷 X 记选题、剪映剪视频、改 PPT 和多 Agent 协同等任务。",
+        "source": "X：卡尔的 AI 沃茨 (@aiwarts)",
+        "sourceId": "aihot",
+        "category": "tip",
+        "publishedAt": "2026-12-16T14:21:39.000Z",
+        "links": {
+          "original": "https://x.com/aiwarts/status/2133205921606275227"
+        }
+      },
+      {
+        "id": "aihot-0e5d280ce062",
+        "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型",
+        "summary": "Meta 于 12 月 16 日发布 Muse Video 2 与 Muse Image 2，支持在 Muse 应用内或通过 Agent 和 API 使用，Muse Video 2 定价 $0.08 / second 输入与输出视频，Muse Image 2 为 $0.01 / image。",
+        "source": "Meta AI：Research Blog（网页）",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-16T07:00:00.000Z",
+        "links": {
+          "original": "https://research.meta.ai/blog/muse-video2-and-image2"
+        }
+      },
+      {
+        "id": "aihot-fdf4a104d1dd",
+        "title": "DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4",
+        "summary": "Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。",
+        "source": "Hacker News：AI 热帖",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "links": {
+          "original": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+        }
+      },
+      {
+        "id": "aihot-7edcd834f903",
+        "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+        "summary": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。",
+        "source": "Google Blog：AI（RSS）",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-16T20:00:00.000Z",
+        "links": {
+          "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        }
+      },
+      {
+        "id": "aihot-5e52de8c26fd",
+        "title": "GPT-6.3 Astra 在 ARC-AGI-3 Verified 上取得 100% 成绩",
+        "summary": "作者转发了 @arcprize 的测试结果：GPT-6.3 Astra 在 ARC-AGI（Verified）测试中，ARC-AGI-3 的成绩分别为 100.0%（$12.9K，provider adapter）和 83.0%（$22.1K，standard）；ARC-AGI-2 为 95.8%（$0.66/task），ARC-AGI-1 为 98.5%（$0.17/task）。ARC Prize 称，该模型使用标准测试框架在 ARC-AGI-3 上取得了 83.0% 的 SOTA 成绩。",
+        "source": "X：Sherwin Wu（@sherwinwu）",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-16T19:41:49.000Z",
+        "links": {
+          "original": "https://x.com/sherwinwu/status/2133286493053747385"
+        }
+      },
+      {
+        "id": "aihot-951c2407dcdf",
+        "title": "Anthropic 员工解释近期 Claude 账号封禁增多原因并给出申诉入口",
+        "summary": "Anthropic 的 Lydia Hallie 说明近期 Claude 账号封禁增多的背景，部分正常账号被误封。封禁针对账号农场转售访问、大规模知识蒸馏、网络攻击，以及在不支持的国家使用或规避封禁新建账号。被误封用户应登录被封账号通过 http://claude.ai/restricted 申诉，而不是重新注册账号。",
+        "source": "X：Lydia Hallie（Anthropic，Claude Code） (@lydiahallie)",
         "sourceId": "aihot",
         "category": "industry",
-        "publishedAt": "2026-12-15T01:15:07.000Z",
+        "publishedAt": "2026-12-16T19:29:31.000Z",
         "links": {
-          "original": "https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw"
+          "original": "https://x.com/lydiahallie/status/2133283399297298466"
+        }
+      },
+      {
+        "id": "aihot-95df72d8089f",
+        "title": "Perplexity 开放 Hydra 1 Flash 模型权重并发布论文",
+        "summary": "Perplexity 宣布，Hydra 1 Flash 模型权重和独立 harness 现已开放，论文 PDF 发布于 r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf。权重托管在 Hugging Face 的 perplexity-ai/hydra-1-flash 仓库，代码位于 GitHub 的 perplexityai/hydra 仓库。",
+        "source": "X：Perplexity (@perplexity_ai)",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-16T17:11:18.000Z",
+        "links": {
+          "original": "https://x.com/perplexity_ai/status/2133248617842622697"
+        }
+      },
+      {
+        "id": "aihot-f0231f037491",
+        "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+        "summary": "Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。",
+        "source": "Google DeepMind：Blog（RSS）",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-16T16:00:35.000Z",
+        "links": {
+          "original": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
         }
       }
     ]
