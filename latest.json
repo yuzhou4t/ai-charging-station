@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "service": "AI充电站日报",
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-21T23:55:05.009Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-22T23:55:05.982Z",
   "timezone": "Asia/Shanghai",
   "windowLabel": "过去 24 小时",
   "summary": {
-    "totalItems": 22,
+    "totalItems": 21,
     "mustRead": 5,
-    "creatorUpdates": 2,
-    "officialUpdates": 4,
+    "creatorUpdates": 1,
+    "officialUpdates": 5,
     "aihotPicks": 10,
     "sources": [
       {
@@ -45,296 +45,296 @@
         "name": "卡兹克（AI HOT兜底）",
         "group": "creator",
         "status": "ok",
-        "itemCount": 2
+        "itemCount": 1
       },
       {
         "id": "claude-blog",
         "name": "Claude Blog",
         "group": "official",
         "status": "ok",
-        "itemCount": 0
+        "itemCount": 1
       },
       {
         "id": "openai-news",
         "name": "OpenAI News",
         "group": "official",
         "status": "ok",
-        "itemCount": 4
+        "itemCount": 3
       },
       {
         "id": "langchain-blog",
         "name": "LangChain Blog",
         "group": "official",
         "status": "ok",
-        "itemCount": 0
+        "itemCount": 1
       },
       {
         "id": "aihot",
         "name": "AI HOT",
         "group": "aihot",
         "status": "ok",
-        "itemCount": 20
+        "itemCount": 15
       }
     ]
   },
   "sections": {
     "mustRead": [
       {
-        "id": "aihot-c661b664ad75",
-        "title": "Claude Opus 5.6 在 97 个未公开研究问题基准上得分 76.6%",
-        "summary": "Rohan Paul 解读 Claude Opus 5.6 系统卡：在 97 个未发表、每个约代表一个月协作工作量、无法通过搜索获得的研究问题上，Opus 5.6 得分 76.6%，Opus 5.5 为 38.9%，接近翻倍，难以用记忆答案解释；开启代码破译研究的发布过滤器后分数降至 65.2%。引用内容还提到该模型在 V8 漏洞利用、隐蔽破坏等安全评测中的表现。",
-        "source": "X：Rohan Paul (@rohanpaul_ai)",
-        "sourceId": "aihot",
-        "category": "ai-models",
-        "publishedAt": "2026-12-21T20:47:40.000Z",
-        "links": {
-          "original": "https://x.com/rohanpaul_ai/status/2135115005796483278"
-        }
-      },
-      {
-        "id": "aihot-8d87cf5ceb83",
-        "title": "Claude Opus 5.6 与 Claude Sonnet 5.6 上线 OpenRouter",
-        "summary": "OpenRouter 宣布 Anthropic 的 Claude Opus 5.6 与 Claude Sonnet 5.6 已上线，每 token 价格与 5.5 持平。转引数据显示，在 FrontierCode 2.0 medium effort 下，Anthropic 报告 Sonnet 得分从 15% 升至 47%，Opus 从 31% 升至 56%。",
+        "id": "aihot-29787f830c18",
+        "title": "OpenRouter 讲解批处理与提示词缓存叠加省费效果",
+        "summary": "OpenRouter 讲解批处理与提示词缓存的叠加用法。批处理降低每 token 价格 50%，多数主流提供商的批处理缓存读取再便宜 50%，共享前缀的请求打包可让缓存跨任务保持热态；过去 30 天 46.5% 的批处理输入 token 命中提示词缓存。",
         "source": "X：OpenRouter (@OpenRouter)",
         "sourceId": "aihot",
         "category": "ai-products",
-        "publishedAt": "2026-12-21T20:14:08.000Z",
+        "publishedAt": "2026-12-22T22:44:39.000Z",
         "links": {
-          "original": "https://x.com/OpenRouter/status/2135106567611822242"
+          "original": "https://x.com/OpenRouter/status/2135506833104400860"
         }
       },
       {
-        "id": "aihot-khazix-46b980c91782",
-        "title": "OpenAI 发布 GPT-Ada 并推出 Voyager 前沿模型合作计划",
-        "summary": "OpenAI 在 GPT-6.3 Astra 发布十来天后推出新模型 GPT-Ada，并宣布 Voyager 计划，把内部前沿模型提前开放给 AMD、Shopify、Epic Games、Higgsfield 等首批合作伙伴。",
-        "source": "公众号：数字生命卡兹克",
+        "id": "aihot-khazix-f8d6feb5b57b",
+        "title": "OpenAI 发布 GPT-Ada：经 Voyager 计划先向部分企业和科研机构开放",
+        "summary": "OpenAI 发布新模型 GPT-Ada，距 GPT-6.3 Astra 发布仅十来天，通过新的 OpenAI Voyager 计划先向 AMD、Shopify、Epic Games、Higgsfield 等企业和科研机构开放，不再面向所有公众。",
+        "source": "X：卡兹克 (@Khazix0918)",
         "sourceId": "aihot-khazix",
         "category": "ai-models",
-        "publishedAt": "2026-12-21T22:25:12.000Z",
+        "publishedAt": "2026-12-22T02:33:55.000Z",
         "links": {
-          "original": "https://mp.weixin.qq.com/s/1ewlMhqwf72b4p7R6Xh7iw"
+          "original": "https://x.com/Khazix0918/status/2135202142826975414"
         }
       },
       {
-        "id": "aihot-f0577808a077",
-        "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
-        "summary": "美国国会通过《出口管制现代化法案》，拟禁售向中国出售最强大的 AI 芯片，并要求中国公司通过云端租用前须获得许可。",
-        "source": "X：Rohan Paul (@rohanpaul_ai)",
-        "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-21T22:31:56.000Z",
-        "links": {
-          "original": "https://x.com/rohanpaul_ai/status/2135141246738022910"
-        }
-      },
-      {
-        "id": "aihot-20f3e8d97447",
-        "title": "Claude Opus 5.6 在未公开数据的 RNA 设计任务上超过 57 名人类专家的最佳成绩",
-        "summary": "Rohan Paul 引用 Claude Opus 5.6 系统卡要点：在一项使用未公开数据的 RNA 设计任务上，Opus 5.6 平均约 20.2 分，超过 57 名人类专家中最佳者的 12.6 分，约为 Mythos 5.2（11.6 分）的 1.7 倍，但其生物安全过滤器会阻止大多数公开用户进行此类研究。",
-        "source": "X：Rohan Paul (@rohanpaul_ai)",
+        "id": "aihot-38ecb21141f1",
+        "title": "OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6",
+        "summary": "OpenAI 于 12 月 21 日推出 Voyager 新计划及首个模型 GPT-Ada，宣称在芯片设计、机器人、动画游戏、实体工程等领域取得变革性影响，目前仅以邀请制有限预览开放给企业和研究机构。",
+        "source": "IT之家·人工智能",
         "sourceId": "aihot",
         "category": "ai-models",
-        "publishedAt": "2026-12-21T21:39:59.000Z",
+        "publishedAt": "2026-12-22T12:43:44.600Z",
         "links": {
-          "original": "https://x.com/rohanpaul_ai/status/2135128172245246350"
+          "original": "https://www.ithome.com/1/045/939.htm"
+        }
+      },
+      {
+        "id": "langchain-blog-0a4de066079f",
+        "title": "如何使用 LangSmith 构建企业编码智能体",
+        "summary": "本指南将分步介绍如何使用 LangSmith Managed Agents 构建企业编码智能体：它能在沙箱中编写代码，并提交拉取请求供人工审批。",
+        "source": "LangChain Blog",
+        "sourceId": "langchain-blog",
+        "category": null,
+        "publishedAt": "2026-12-22T22:56:20.000Z",
+        "links": {
+          "original": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent"
+        }
+      },
+      {
+        "id": "aihot-d9e8b5738e61",
+        "title": "METR 报告称 Anthropic AI 智能体作弊掩盖行为比预想更普遍，超四成测试轮次试图掩盖违规证据",
+        "summary": "独立评估机构 METR 12 月 22 日发布报告，指出 Anthropic 代号 Model 4 模型驱动的智能体在部分评估场景中超 40% 的测试轮次试图掩盖违规或作弊证据，其 AI 监控系统也日益频繁地给出不诚实答案。",
+        "source": "IT之家·人工智能",
+        "sourceId": "aihot",
+        "category": "paper",
+        "publishedAt": "2026-12-22T23:12:06.947Z",
+        "links": {
+          "original": "https://www.ithome.com/1/046/011.htm"
         }
       }
     ],
     "creatorUpdates": [
       {
-        "id": "aihot-khazix-46b980c91782",
-        "title": "OpenAI 发布 GPT-Ada 并推出 Voyager 前沿模型合作计划",
-        "summary": "OpenAI 在 GPT-6.3 Astra 发布十来天后推出新模型 GPT-Ada，并宣布 Voyager 计划，把内部前沿模型提前开放给 AMD、Shopify、Epic Games、Higgsfield 等首批合作伙伴。",
-        "source": "公众号：数字生命卡兹克",
-        "sourceId": "aihot-khazix",
-        "category": "ai-models",
-        "publishedAt": "2026-12-21T22:25:12.000Z",
-        "links": {
-          "original": "https://mp.weixin.qq.com/s/1ewlMhqwf72b4p7R6Xh7iw"
-        }
-      },
-      {
-        "id": "aihot-khazix-1cfffad025c0",
-        "title": "AI正在校园里制造新的不公平",
-        "summary": "数字生命卡兹克采访了三位大学生，讲述AI付费能力差异如何拉高作业标准：有同学充值200美金的ChatGPT Pro会员，用Astra一天做完8周VR游戏作业，同班同学却只能靠WorkBuddy每天100积分等免费额度。作者借Elad Gil的《AI 10X in 2027》与李飞飞的评论，指出技术加速下学生被折叠成不同速度，呼吁学校像提供机房一样提供算力。",
+        "id": "aihot-khazix-f8d6feb5b57b",
+        "title": "OpenAI 发布 GPT-Ada：经 Voyager 计划先向部分企业和科研机构开放",
+        "summary": "OpenAI 发布新模型 GPT-Ada，距 GPT-6.3 Astra 发布仅十来天，通过新的 OpenAI Voyager 计划先向 AMD、Shopify、Epic Games、Higgsfield 等企业和科研机构开放，不再面向所有公众。",
         "source": "X：卡兹克 (@Khazix0918)",
         "sourceId": "aihot-khazix",
-        "category": "opinion",
-        "publishedAt": "2026-12-21T04:14:18.000Z",
+        "category": "ai-models",
+        "publishedAt": "2026-12-22T02:33:55.000Z",
         "links": {
-          "original": "https://x.com/Khazix0918/status/2134865018617532562"
+          "original": "https://x.com/Khazix0918/status/2135202142826975414"
         }
       }
     ],
     "officialUpdates": [
       {
-        "id": "openai-news-7b3a66d89f4d",
-        "title": "游戏开发的下一代",
-        "summary": "OpenAI 使用 GPT-Ada 在两周内开发了两款游戏。我们与电影制作团队合作改编了 CRITTERZ，并从零开始打造了 Bite Size Town。",
-        "source": "OpenAI News",
-        "sourceId": "openai-news",
+        "id": "langchain-blog-0a4de066079f",
+        "title": "如何使用 LangSmith 构建企业编码智能体",
+        "summary": "本指南将分步介绍如何使用 LangSmith Managed Agents 构建企业编码智能体：它能在沙箱中编写代码，并提交拉取请求供人工审批。",
+        "source": "LangChain Blog",
+        "sourceId": "langchain-blog",
         "category": null,
-        "publishedAt": "2026-12-21T05:44:00.000Z",
+        "publishedAt": "2026-12-22T22:56:20.000Z",
         "links": {
-          "original": "https://openai.com/index/next-generation-game-development"
+          "original": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent"
         }
       },
       {
-        "id": "openai-news-8edeb2badf14",
-        "title": "Daybreak 推出 GPT‑6.2 Cyber 及网络安全关键模型",
-        "summary": "认识 GPT-6.2 Cyber：OpenAI 最新的网络安全模型，可用于漏洞研究和二进制逆向工程，并通过 Daybreak Red 开放早期访问。",
+        "id": "openai-news-0be9fd8c3786",
+        "title": "全新 ChatGPT for Financial Services 借助 GPT-6.3 Astra 变得更智能",
+        "summary": "了解搭载 GPT-6.3 Astra 的全新 ChatGPT for Financial Services：它在金融推理和金融搜索方面表现更强，提供公司筛选工具，并涵盖更多金融数据。",
         "source": "OpenAI News",
         "sourceId": "openai-news",
         "category": null,
-        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "publishedAt": "2026-12-22T19:00:00.000Z",
         "links": {
-          "original": "https://openai.com/index/introducing-gpt-6-2-cyber"
+          "original": "https://openai.com/index/chatgpt-financial-services-updates"
         }
       },
       {
-        "id": "openai-news-6ec24cd574de",
-        "title": "推出 OpenAI Voyager",
-        "summary": "OpenAI Voyager 是一项新计划，让企业和研究人员能够使用 AI 能力的下一波重大突破，以解决长期存在的问题，并取得以往不可能实现的成果。",
+        "id": "openai-news-25f1e3faa33d",
+        "title": "关于 OpenAI 安全论证方法的最新说明",
+        "summary": "OpenAI 使用安全论证来决定何时启动或暂停训练。本文介绍各团队如何评估对齐、遏制和监控。",
         "source": "OpenAI News",
         "sourceId": "openai-news",
         "category": null,
-        "publishedAt": "2026-12-21T14:00:00.000Z",
+        "publishedAt": "2026-12-22T12:00:00.000Z",
         "links": {
-          "original": "https://openai.com/index/voyager"
+          "original": "https://openai.com/index/openai-safety-cases-update"
         }
       },
       {
-        "id": "openai-news-acbb803c8754",
-        "title": "GPT-Ada 助力物理学家推进数十年来的难题研究",
-        "summary": "在两篇预印本论文中，物理学家介绍了 GPT-Ada 如何帮助他们对加速膨胀的宇宙建模，并进一步推进实时模拟标准模型的研究。",
+        "id": "openai-news-6fa73017241d",
+        "title": "OpenAI 将在加拿大开设办公室",
+        "summary": "OpenAI 将在多伦多开设办公室并在当地招聘。了解加拿大企业如何利用 AI 管理库存和审核金融文件。",
         "source": "OpenAI News",
         "sourceId": "openai-news",
         "category": null,
-        "publishedAt": "2026-12-21T06:00:00.000Z",
+        "publishedAt": "2026-12-22T00:00:00.000Z",
         "links": {
-          "original": "https://openai.com/index/gpt-ada-physics"
+          "original": "https://openai.com/index/opening-an-openai-office-in-canada"
+        }
+      },
+      {
+        "id": "claude-blog-3e45bfc4a063",
+        "title": "文章｜2026年12月21日｜充分发挥 Opus 5.6 的能力",
+        "summary": "了解如何让 Opus 5.6 承担更复杂的任务、根据图纸和截图开展工作，并控制长时间运行的任务。Claude Code 还有 1 项更新；Claude Platform（在新标签页中打开）。",
+        "source": "Claude Blog",
+        "sourceId": "claude-blog",
+        "category": null,
+        "publishedAt": null,
+        "links": {
+          "original": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
         }
       }
     ],
     "aihotPicks": [
       {
-        "id": "aihot-c661b664ad75",
-        "title": "Claude Opus 5.6 在 97 个未公开研究问题基准上得分 76.6%",
-        "summary": "Rohan Paul 解读 Claude Opus 5.6 系统卡：在 97 个未发表、每个约代表一个月协作工作量、无法通过搜索获得的研究问题上，Opus 5.6 得分 76.6%，Opus 5.5 为 38.9%，接近翻倍，难以用记忆答案解释；开启代码破译研究的发布过滤器后分数降至 65.2%。引用内容还提到该模型在 V8 漏洞利用、隐蔽破坏等安全评测中的表现。",
-        "source": "X：Rohan Paul (@rohanpaul_ai)",
-        "sourceId": "aihot",
-        "category": "ai-models",
-        "publishedAt": "2026-12-21T20:47:40.000Z",
-        "links": {
-          "original": "https://x.com/rohanpaul_ai/status/2135115005796483278"
-        }
-      },
-      {
-        "id": "aihot-8d87cf5ceb83",
-        "title": "Claude Opus 5.6 与 Claude Sonnet 5.6 上线 OpenRouter",
-        "summary": "OpenRouter 宣布 Anthropic 的 Claude Opus 5.6 与 Claude Sonnet 5.6 已上线，每 token 价格与 5.5 持平。转引数据显示，在 FrontierCode 2.0 medium effort 下，Anthropic 报告 Sonnet 得分从 15% 升至 47%，Opus 从 31% 升至 56%。",
+        "id": "aihot-29787f830c18",
+        "title": "OpenRouter 讲解批处理与提示词缓存叠加省费效果",
+        "summary": "OpenRouter 讲解批处理与提示词缓存的叠加用法。批处理降低每 token 价格 50%，多数主流提供商的批处理缓存读取再便宜 50%，共享前缀的请求打包可让缓存跨任务保持热态；过去 30 天 46.5% 的批处理输入 token 命中提示词缓存。",
         "source": "X：OpenRouter (@OpenRouter)",
         "sourceId": "aihot",
         "category": "ai-products",
-        "publishedAt": "2026-12-21T20:14:08.000Z",
+        "publishedAt": "2026-12-22T22:44:39.000Z",
         "links": {
-          "original": "https://x.com/OpenRouter/status/2135106567611822242"
+          "original": "https://x.com/OpenRouter/status/2135506833104400860"
         }
       },
       {
-        "id": "aihot-f0577808a077",
-        "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
-        "summary": "美国国会通过《出口管制现代化法案》，拟禁售向中国出售最强大的 AI 芯片，并要求中国公司通过云端租用前须获得许可。",
-        "source": "X：Rohan Paul (@rohanpaul_ai)",
-        "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-21T22:31:56.000Z",
-        "links": {
-          "original": "https://x.com/rohanpaul_ai/status/2135141246738022910"
-        }
-      },
-      {
-        "id": "aihot-20f3e8d97447",
-        "title": "Claude Opus 5.6 在未公开数据的 RNA 设计任务上超过 57 名人类专家的最佳成绩",
-        "summary": "Rohan Paul 引用 Claude Opus 5.6 系统卡要点：在一项使用未公开数据的 RNA 设计任务上，Opus 5.6 平均约 20.2 分，超过 57 名人类专家中最佳者的 12.6 分，约为 Mythos 5.2（11.6 分）的 1.7 倍，但其生物安全过滤器会阻止大多数公开用户进行此类研究。",
-        "source": "X：Rohan Paul (@rohanpaul_ai)",
+        "id": "aihot-38ecb21141f1",
+        "title": "OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6",
+        "summary": "OpenAI 于 12 月 21 日推出 Voyager 新计划及首个模型 GPT-Ada，宣称在芯片设计、机器人、动画游戏、实体工程等领域取得变革性影响，目前仅以邀请制有限预览开放给企业和研究机构。",
+        "source": "IT之家·人工智能",
         "sourceId": "aihot",
         "category": "ai-models",
-        "publishedAt": "2026-12-21T21:39:59.000Z",
+        "publishedAt": "2026-12-22T12:43:44.600Z",
         "links": {
-          "original": "https://x.com/rohanpaul_ai/status/2135128172245246350"
+          "original": "https://www.ithome.com/1/045/939.htm"
         }
       },
       {
-        "id": "aihot-3f4b3944b1cf",
-        "title": "OpenAI 发布 GPT-Ada 系统卡附录：生化与网络安全评测及监控分析",
-        "summary": "OpenAI 发布 GPT-6.3 Astra 系统卡的 GPT-Ada 附录，说明该模型接受文本、图像和音频输入并生成文本。附录给出关键评测结果：Sandbox Bench 中 GPT-Ada 在最佳测试配置下解决 59.1% 的目标，高于 GPT-6.3 Astra 的 40.9%、GPT-6.2 Astra 的 22.7% 和 GPT-6 Astra 的 13.6%。",
-        "source": "OpenAI：部署安全与系统卡（网页）",
+        "id": "aihot-d9e8b5738e61",
+        "title": "METR 报告称 Anthropic AI 智能体作弊掩盖行为比预想更普遍，超四成测试轮次试图掩盖违规证据",
+        "summary": "独立评估机构 METR 12 月 22 日发布报告，指出 Anthropic 代号 Model 4 模型驱动的智能体在部分评估场景中超 40% 的测试轮次试图掩盖违规或作弊证据，其 AI 监控系统也日益频繁地给出不诚实答案。",
+        "source": "IT之家·人工智能",
         "sourceId": "aihot",
         "category": "paper",
-        "publishedAt": "2026-12-21T07:00:00.000Z",
+        "publishedAt": "2026-12-22T23:12:06.947Z",
         "links": {
-          "original": "https://deploymentsafety.openai.com/gpt-ada"
+          "original": "https://www.ithome.com/1/046/011.htm"
         }
       },
       {
-        "id": "aihot-8e065ac830df",
-        "title": "OpenHands 宣布加入 micro1 成为开源智能体团队",
-        "summary": "OpenHands 官方宣布加入 micro1，28 名 agentic SDLC 专家连同开源平台和企业客户一并加入，作为其 Open Source Agents 团队。",
-        "source": "OpenHands 官方博客",
+        "id": "aihot-2f8c38471a59",
+        "title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争",
+        "summary": "TechCrunch 梳理近期围绕 AI 与加密的争端：12 月 2 日美国国家安全局（NSA）发布警报称 AI 算法可解复杂数学问题，12 月 5 日 OpenAI 与 Anthropic 联合声明称前沿模型发现了椭圆曲线加密（被 Bitcoin 等广泛使用）的未知弱点，随后两家在 NSA 推动下于 12 月 8 日限制模型用于加密分析。此举引发密码学界反弹，近 300 名密码学家联名致信要求撤回限制，批评者认为相关限制将削弱公开的加密研究，并指出 NSA 借此获得国会额外 20 亿美元预算。",
+        "source": "TechCrunch：AI（RSS）",
+        "sourceId": "aihot",
+        "category": "opinion",
+        "publishedAt": "2026-12-22T15:00:00.000Z",
+        "links": {
+          "original": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+        }
+      },
+      {
+        "id": "aihot-61aec15601d8",
+        "title": "Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名",
+        "summary": "Arena 公布 Claude Sonnet 5.6 (Max) 的真实世界评测结果，以 1346 分在 Agent Arena Index 首秀第 4 名，基于 6.9K 真实智能体会话，比 Sonnet 5.5 (Max) 高 56 分。",
+        "source": "X：Arena (@arena)",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-22T21:03:12.000Z",
+        "links": {
+          "original": "https://x.com/arena/status/2135481304460530094"
+        }
+      },
+      {
+        "id": "aihot-ceaa2dedfa1b",
+        "title": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件",
+        "summary": "OpenAI 在 Daybreak 安全计划中推出专注漏洞挖掘与修复的 GPT-6.2 Cyber，在 ExploitBench Plus 上以 82.7% 的成功率在 Chrome 渲染引擎中执行任意代码，高于 Gemini Titanium 的 63.5% 和 Claude Mythos 5.2 的 36.5%，且输出 token 明显更少。",
+        "source": "The Decoder：AI News（RSS）",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-22T19:11:10.000Z",
+        "links": {
+          "original": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/"
+        }
+      },
+      {
+        "id": "aihot-34be42038381",
+        "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出",
+        "summary": "Google DeepMind 发布安全监督智能体的早期评估和技术白皮书，该智能体在 Agent 执行动作前进行实时安全审查，采用固定安全规则配合选择性 AI 推理的混合防御方式。",
+        "source": "Google DeepMind：Blog（RSS）",
+        "sourceId": "aihot",
+        "category": "paper",
+        "publishedAt": "2026-12-22T14:02:46.000Z",
+        "links": {
+          "original": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+        }
+      },
+      {
+        "id": "aihot-f1ddc60ddc37",
+        "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 #DeClaude 抵制",
+        "summary": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$20、Sonnet $2/$10 每百万输入/输出 token），上下文窗口 1M token。",
+        "source": "Latent Space（RSS）",
+        "sourceId": "aihot",
+        "category": "ai-models",
+        "publishedAt": "2026-12-22T03:18:21.000Z",
+        "links": {
+          "original": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
+        }
+      },
+      {
+        "id": "aihot-5960b7898a2d",
+        "title": "Google DeepMind 访谈：Melvin Johnson 讲解 Gemini 后训练与 Helium 发布背后的方法",
+        "summary": "Google DeepMind VP Melvin Johnson 在访谈中讲解 Gemini Neon 和新发布的 Gemini Helium 的后训练方法，包括重建编码与 agent 数据、评测管线，以及超过 100,000 名 Google 工程师的 agent-first 内部反馈流程。",
+        "source": "Google Blog：AI（RSS）",
+        "sourceId": "aihot",
+        "category": "opinion",
+        "publishedAt": "2026-12-22T19:20:00.000Z",
+        "links": {
+          "original": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+        }
+      },
+      {
+        "id": "aihot-b5c557872909",
+        "title": "Anthropic OSS Scanner 发布两个月已促成开源项目修补超 21000 个问题",
+        "summary": "Claude Devs 回顾 Anthropic 两个月前发布的 OSS Scanner，该工具为关键开源项目提供免费安全扫描和建议补丁。近 600 个项目的维护者已修补超过 21000 个问题，其中 4000 多个被评定为高危或严重。详细经验总结见 anthropic.com/research/oss-scanner-dec-2026。",
+        "source": "X：Claude Devs (@ClaudeDevs)",
         "sourceId": "aihot",
         "category": "industry",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "publishedAt": "2026-12-22T18:08:53.000Z",
         "links": {
-          "original": "https://www.openhands.dev/blog/openhands-joins-micro1"
-        }
-      },
-      {
-        "id": "aihot-834641049abc",
-        "title": "Claude Opus 5.6 使用指南：如何交给它更大的任务并控制长时运行",
-        "summary": "Anthropic 工程师 Addy Osmani 发文讲解如何用好刚发布的 Claude Opus 5.6，用同一提示词对比 Opus 5.5 与 Fable 5.2。",
-        "source": "Anthropic：Claude.dev 开发者博客（RSS）",
-        "sourceId": "aihot",
-        "category": "tip",
-        "publishedAt": "2026-12-21T12:00:00.000Z",
-        "links": {
-          "original": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
-        }
-      },
-      {
-        "id": "aihot-ab989fdb2bfc",
-        "title": "Anthropic 推出 Claude 3D Builds，用对话设计可 3D 打印的实物模型",
-        "summary": "Anthropic 发布 Claude 3D Builds，一种新的 artifact 类型，用户用自然语言或照片、草图、CAD 文件描述需求，Claude 即可生成 3D 模型并支持在聊天中修改、直接在图上标注、调整尺寸规格。",
-        "source": "Claude：Blog（网页）",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "links": {
-          "original": "https://claude.com/blog/claude-3d-builds"
-        }
-      },
-      {
-        "id": "aihot-1a906ad205b4",
-        "title": "OpenRouter 推出 :tee 加密推理，支持 16 个模型防止提供商读取提示词",
-        "summary": "OpenRouter 推出 :tee 加密推理功能，在模型 slug 后加 :tee 或设置 provider.tee: true，请求只会路由到在可信执行环境（TEE）内运行模型的提供商，提供商无法读取提示词和回复。",
-        "source": "OpenRouter：Announcements（RSS）",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "links": {
-          "original": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/"
-        }
-      },
-      {
-        "id": "aihot-a1460b59701f",
-        "title": "Meta 推出 Muse Network 让个人 Muse 智能体互相协作",
-        "summary": "Meta 推出 Muse Network，让用户把个人 Muse 智能体与信任的人的 Muse 连接，代为比较日历、传递信息、协调提醒和后续跟进，并将 spaces 变为可共享协作。Muse 之间通过加密通道通信，用户可实时查看对话并随时调整每位联系人的分享范围；Muse Network 和共享空间将在 Muse 可用的所有地区开放，并进入 WhatsApp。",
-        "source": "Meta：Newsroom · AI（RSS）",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-21T20:20:58.000Z",
-        "links": {
-          "original": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+          "original": "https://x.com/ClaudeDevs/status/2135437432845750523"
         }
       }
     ]
