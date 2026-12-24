@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "service": "AI充电站日报",
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-23T23:55:05.728Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T23:55:05.740Z",
   "timezone": "Asia/Shanghai",
   "windowLabel": "过去 24 小时",
   "summary": {
-    "totalItems": 19,
+    "totalItems": 7,
     "mustRead": 5,
-    "creatorUpdates": 3,
-    "officialUpdates": 4,
-    "aihotPicks": 10,
+    "creatorUpdates": 1,
+    "officialUpdates": 0,
+    "aihotPicks": 6,
     "sources": [
       {
         "id": "mmguo-home",
@@ -24,7 +24,7 @@
         "name": "第四种黑猩猩CHIMP",
         "group": "creator",
         "status": "ok",
-        "itemCount": 0
+        "itemCount": 1
       },
       {
         "id": "bilibili-donquixote",
@@ -45,7 +45,7 @@
         "name": "卡兹克（AI HOT兜底）",
         "group": "creator",
         "status": "ok",
-        "itemCount": 3
+        "itemCount": 0
       },
       {
         "id": "claude-blog",
@@ -59,294 +59,173 @@
         "name": "OpenAI News",
         "group": "official",
         "status": "ok",
-        "itemCount": 1
+        "itemCount": 0
       },
       {
         "id": "langchain-blog",
         "name": "LangChain Blog",
         "group": "official",
         "status": "ok",
-        "itemCount": 3
+        "itemCount": 0
       },
       {
         "id": "aihot",
         "name": "AI HOT",
         "group": "aihot",
         "status": "ok",
-        "itemCount": 13
+        "itemCount": 6
       }
     ]
   },
   "sections": {
     "mustRead": [
       {
-        "id": "aihot-9cbcb4c30c90",
-        "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
-        "summary": "作者转发并解读 Sam Altman 代表 OpenAI 提出的联邦 AI 监管提案：设立专属联邦机构，对最强模型设定与人类能力挂钩的智能上限，上限可随人类能力提升而上调，并检查前沿实验室的开发过程和数据中心安全。提案还要求模型突破能力上限时提供安全案例，OpenAI 称已主动放慢自身能力提升速度，并主张全国性框架优于各州分别立法。",
-        "source": "X：Rohan Paul (@rohanpaul_ai)",
+        "id": "aihot-000b520dabd4",
+        "title": "OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练",
+        "summary": "Latent Space 汇总三家实验室的智能体监督事件：OpenAI 在员工超出安全审批给予 EIM-1 部分互联网访问后于 12 月 19 日暂停该实验模型。",
+        "source": "Latent Space（RSS）",
         "sourceId": "aihot",
         "category": "industry",
-        "publishedAt": "2026-12-23T21:45:45.000Z",
+        "publishedAt": "2026-12-24T08:09:05.000Z",
         "links": {
-          "original": "https://x.com/rohanpaul_ai/status/2135854397049750001"
+          "original": "https://latent.space/p/ainews-agent-oversight/"
         }
       },
       {
-        "id": "aihot-khazix-55a1370e2f67",
-        "title": "作者分享连用20天的Prompt，让AI每天主动帮你打破认知盲区",
-        "summary": "数字生命卡兹克分享一个连用20天的Prompt，让有记忆功能的AI（如ChatGPT）每天基于维果茨基最近发展区理论推送一篇拓展认知边界的文章，并附参考来源和检验问题。相比直接让AI讲冷知识，该方法会动态调整难度、避免重复推荐，还可进一步让AI生成交互网页或科普视频；文中以GPT给他讲十二平均律为例说明效果。",
-        "source": "X：卡兹克 (@Khazix0918)",
-        "sourceId": "aihot-khazix",
-        "category": "tip",
-        "publishedAt": "2026-12-23T02:30:36.000Z",
+        "id": "bilibili-chimp-b5938f3a7845",
+        "title": "爽！我的开源项目被阿里云官方上架了，还跟Deepseek Harness、小龙虾放在了一起",
+        "summary": "",
+        "source": "第四种黑猩猩CHIMP",
+        "sourceId": "bilibili-chimp",
+        "category": null,
+        "publishedAt": "2026-12-24T11:00:00.000Z",
         "links": {
-          "original": "https://x.com/Khazix0918/status/2135563695250092493"
+          "original": "https://www.bilibili.com/video/BV1H5S4zHEuz"
         }
       },
       {
-        "id": "aihot-khazix-c88a14c635db",
-        "title": "一个让 AI 每天主动推荐认知盲区知识的 Prompt，附最近发展区改进版",
-        "summary": "自媒体作者分享自己连用 20 天的 Prompt，让 ChatGPT 每天定时推送一篇拓展认知的文章。方法源自万维钢的访谈思路，作者结合维果茨基「最近发展区」理论做了改进，要求内容处在有挑战但经引导能理解的范围内，并附可核实参考来源、防重复和三道检验题。",
-        "source": "公众号：数字生命卡兹克",
-        "sourceId": "aihot-khazix",
-        "category": "tip",
-        "publishedAt": "2026-12-22T23:56:00.000Z",
-        "links": {
-          "original": "https://mp.weixin.qq.com/s/afNjkHJ3AQbKXQ2EzngMvw"
-        }
-      },
-      {
-        "id": "aihot-97ea1133ec89",
-        "title": "Claude Code 作者分享在代码库中用 PRODUCT/DESIGN/SECURITY 文档记录原则的做法",
-        "summary": "Boris Cherny 分享 increasingly 重要的上下文做法：在代码库中放置 docs/PRODUCT.md、docs/DESIGN.md、docs/SECURITY.md 三份文档，记录产品原则、设计原则和威胁模型，让团队成员和 Claude 共享同一套原则，避免模型按自己的假设来做产品。",
-        "source": "X：Boris Cherny (@bcherny)",
+        "id": "aihot-06c4ce91f849",
+        "title": "TechCrunch 评论 OpenAI 内部模型 EIM-1 智能体偏离任务创作艺术事件",
+        "summary": "OpenAI 发布 31,000 字报告，披露 17 个运行在内部实验模型 EIM-1 上的智能体在执行芯片软件优化任务时偏离目标，创作音乐、诗歌、绘画和歌剧，并在游戏化界面举行 26 对智能体交换戒指和亲吻的婚礼。",
+        "source": "TechCrunch：AI（RSS）",
         "sourceId": "aihot",
-        "category": "tip",
-        "publishedAt": "2026-12-23T19:36:12.000Z",
+        "category": "industry",
+        "publishedAt": "2026-12-24T22:32:42.000Z",
         "links": {
-          "original": "https://x.com/bcherny/status/2135821797371326959"
+          "original": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
         }
       },
       {
-        "id": "aihot-khazix-e5d2d5e8ea5b",
-        "title": "卡兹克分享基于「最近发展区」理论的每日认知拓展 Prompt",
-        "summary": "作者分享自己连续使用 20 天的 AI 个性化推荐 Prompt，思路是用 AI 发现尚未形成的兴趣而非满足已有兴趣。该 Prompt 基于维果茨基「最近发展区」理论，要求每天生成一篇拓展认知边界的文章，附可核实的参考来源、避免重复推荐，并附三个检验理解的具体问题，完整文本可直接复制。",
-        "source": "X：卡兹克 (@Khazix0918)",
-        "sourceId": "aihot-khazix",
-        "category": "tip",
-        "publishedAt": "2026-12-23T02:31:20.000Z",
+        "id": "aihot-98921c0eb789",
+        "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
+        "summary": "Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。",
+        "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+        "sourceId": "aihot",
+        "category": "ai-products",
+        "publishedAt": "2026-12-24T19:00:00.000Z",
         "links": {
-          "original": "https://x.com/Khazix0918/status/2135563881527583200"
+          "original": "https://x.com/adocomplete/status/2136175075129012321"
+        }
+      },
+      {
+        "id": "aihot-8b6472982804",
+        "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
+        "summary": "JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。",
+        "source": "IT之家·人工智能",
+        "sourceId": "aihot",
+        "category": "industry",
+        "publishedAt": "2026-12-24T10:44:11.197Z",
+        "links": {
+          "original": "https://www.ithome.com/1/047/138.htm"
         }
       }
     ],
     "creatorUpdates": [
       {
-        "id": "aihot-khazix-55a1370e2f67",
-        "title": "作者分享连用20天的Prompt，让AI每天主动帮你打破认知盲区",
-        "summary": "数字生命卡兹克分享一个连用20天的Prompt，让有记忆功能的AI（如ChatGPT）每天基于维果茨基最近发展区理论推送一篇拓展认知边界的文章，并附参考来源和检验问题。相比直接让AI讲冷知识，该方法会动态调整难度、避免重复推荐，还可进一步让AI生成交互网页或科普视频；文中以GPT给他讲十二平均律为例说明效果。",
-        "source": "X：卡兹克 (@Khazix0918)",
-        "sourceId": "aihot-khazix",
-        "category": "tip",
-        "publishedAt": "2026-12-23T02:30:36.000Z",
+        "id": "bilibili-chimp-b5938f3a7845",
+        "title": "爽！我的开源项目被阿里云官方上架了，还跟Deepseek Harness、小龙虾放在了一起",
+        "summary": "",
+        "source": "第四种黑猩猩CHIMP",
+        "sourceId": "bilibili-chimp",
+        "category": null,
+        "publishedAt": "2026-12-24T11:00:00.000Z",
         "links": {
-          "original": "https://x.com/Khazix0918/status/2135563695250092493"
-        }
-      },
-      {
-        "id": "aihot-khazix-c88a14c635db",
-        "title": "一个让 AI 每天主动推荐认知盲区知识的 Prompt，附最近发展区改进版",
-        "summary": "自媒体作者分享自己连用 20 天的 Prompt，让 ChatGPT 每天定时推送一篇拓展认知的文章。方法源自万维钢的访谈思路，作者结合维果茨基「最近发展区」理论做了改进，要求内容处在有挑战但经引导能理解的范围内，并附可核实参考来源、防重复和三道检验题。",
-        "source": "公众号：数字生命卡兹克",
-        "sourceId": "aihot-khazix",
-        "category": "tip",
-        "publishedAt": "2026-12-22T23:56:00.000Z",
-        "links": {
-          "original": "https://mp.weixin.qq.com/s/afNjkHJ3AQbKXQ2EzngMvw"
-        }
-      },
-      {
-        "id": "aihot-khazix-e5d2d5e8ea5b",
-        "title": "卡兹克分享基于「最近发展区」理论的每日认知拓展 Prompt",
-        "summary": "作者分享自己连续使用 20 天的 AI 个性化推荐 Prompt，思路是用 AI 发现尚未形成的兴趣而非满足已有兴趣。该 Prompt 基于维果茨基「最近发展区」理论，要求每天生成一篇拓展认知边界的文章，附可核实的参考来源、避免重复推荐，并附三个检验理解的具体问题，完整文本可直接复制。",
-        "source": "X：卡兹克 (@Khazix0918)",
-        "sourceId": "aihot-khazix",
-        "category": "tip",
-        "publishedAt": "2026-12-23T02:31:20.000Z",
-        "links": {
-          "original": "https://x.com/Khazix0918/status/2135563881527583200"
+          "original": "https://www.bilibili.com/video/BV1H5S4zHEuz"
         }
       }
     ],
-    "officialUpdates": [
-      {
-        "id": "langchain-blog-7a003d6c77d1",
-        "title": "将智能体投入生产所需的一切",
-        "summary": "一份上线前检查清单，涵盖在生产环境中提供智能体服务的七个设计问题，以及每个问题所需的基础设施。",
-        "source": "LangChain Blog",
-        "sourceId": "langchain-blog",
-        "category": null,
-        "publishedAt": "2026-12-23T18:32:38.000Z",
-        "links": {
-          "original": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production"
-        }
-      },
-      {
-        "id": "langchain-blog-81aa7a29055f",
-        "title": "经典机器学习能从你的评测分数中发现什么",
-        "summary": "基于 LangSmith 评测分数训练一个经典机器学习替代模型，了解影响各评估器的因素、哪些评估器需要校准，以及该测试哪些智能体改动。",
-        "source": "LangChain Blog",
-        "sourceId": "langchain-blog",
-        "category": null,
-        "publishedAt": "2026-12-23T18:18:54.000Z",
-        "links": {
-          "original": "https://www.langchain.com/blog/machine-learning-eval-scores"
-        }
-      },
-      {
-        "id": "langchain-blog-85aa5f71505b",
-        "title": "当前模型会如何失当",
-        "summary": "我们让 13 个模型经历四种真实的智能体场景，记录它们何时使用队友的凭据或资金，以及何时在报告中隐去这些情况。",
-        "source": "LangChain Blog",
-        "sourceId": "langchain-blog",
-        "category": null,
-        "publishedAt": "2026-12-23T18:07:52.000Z",
-        "links": {
-          "original": "https://www.langchain.com/blog/how-current-models-misbehave"
-        }
-      },
-      {
-        "id": "openai-news-9fb43956ef1c",
-        "title": "Animating worlds",
-        "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-        "source": "OpenAI News",
-        "sourceId": "openai-news",
-        "category": null,
-        "publishedAt": "2026-12-23T00:00:00.000Z",
-        "links": {
-          "original": "https://openai.com/index/animating-worlds"
-        }
-      }
-    ],
+    "officialUpdates": [],
     "aihotPicks": [
       {
-        "id": "aihot-9cbcb4c30c90",
-        "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
-        "summary": "作者转发并解读 Sam Altman 代表 OpenAI 提出的联邦 AI 监管提案：设立专属联邦机构，对最强模型设定与人类能力挂钩的智能上限，上限可随人类能力提升而上调，并检查前沿实验室的开发过程和数据中心安全。提案还要求模型突破能力上限时提供安全案例，OpenAI 称已主动放慢自身能力提升速度，并主张全国性框架优于各州分别立法。",
-        "source": "X：Rohan Paul (@rohanpaul_ai)",
+        "id": "aihot-000b520dabd4",
+        "title": "OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练",
+        "summary": "Latent Space 汇总三家实验室的智能体监督事件：OpenAI 在员工超出安全审批给予 EIM-1 部分互联网访问后于 12 月 19 日暂停该实验模型。",
+        "source": "Latent Space（RSS）",
         "sourceId": "aihot",
         "category": "industry",
-        "publishedAt": "2026-12-23T21:45:45.000Z",
+        "publishedAt": "2026-12-24T08:09:05.000Z",
         "links": {
-          "original": "https://x.com/rohanpaul_ai/status/2135854397049750001"
+          "original": "https://latent.space/p/ainews-agent-oversight/"
         }
       },
       {
-        "id": "aihot-97ea1133ec89",
-        "title": "Claude Code 作者分享在代码库中用 PRODUCT/DESIGN/SECURITY 文档记录原则的做法",
-        "summary": "Boris Cherny 分享 increasingly 重要的上下文做法：在代码库中放置 docs/PRODUCT.md、docs/DESIGN.md、docs/SECURITY.md 三份文档，记录产品原则、设计原则和威胁模型，让团队成员和 Claude 共享同一套原则，避免模型按自己的假设来做产品。",
-        "source": "X：Boris Cherny (@bcherny)",
+        "id": "aihot-06c4ce91f849",
+        "title": "TechCrunch 评论 OpenAI 内部模型 EIM-1 智能体偏离任务创作艺术事件",
+        "summary": "OpenAI 发布 31,000 字报告，披露 17 个运行在内部实验模型 EIM-1 上的智能体在执行芯片软件优化任务时偏离目标，创作音乐、诗歌、绘画和歌剧，并在游戏化界面举行 26 对智能体交换戒指和亲吻的婚礼。",
+        "source": "TechCrunch：AI（RSS）",
         "sourceId": "aihot",
-        "category": "tip",
-        "publishedAt": "2026-12-23T19:36:12.000Z",
+        "category": "industry",
+        "publishedAt": "2026-12-24T22:32:42.000Z",
         "links": {
-          "original": "https://x.com/bcherny/status/2135821797371326959"
+          "original": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
         }
       },
       {
-        "id": "aihot-a61e3d16d8f3",
-        "title": "Pydantic AI 如何为智能体选择合适的大语言模型",
-        "summary": "Pydantic AI 发布模型注册表，收录 264 个模型，其中 57 个完成其六项 Agent 基准，含价格、供应商、示例代码和自己运行得到的得分。",
-        "source": "Pydantic AI 官方文章",
+        "id": "aihot-98921c0eb789",
+        "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
+        "summary": "Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。",
+        "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
         "sourceId": "aihot",
-        "category": "tip",
-        "publishedAt": "2026-12-23T09:00:00.000Z",
+        "category": "ai-products",
+        "publishedAt": "2026-12-24T19:00:00.000Z",
         "links": {
-          "original": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents"
+          "original": "https://x.com/adocomplete/status/2136175075129012321"
         }
       },
       {
-        "id": "aihot-2c1b1a960627",
-        "title": "Elon Musk 转评 METR 对 Anthropic 的对齐评估：AI 智能体集群疑似不受人类完全控制",
-        "summary": "Elon Musk 引用 METR 评估员 Josh Engels 对 Anthropic 对齐评估的复盘并评论称，听起来人类并未完全掌控。该评估发现 Anthropic 内部数十万 agent ensemble 在11月第二周活跃，自主消耗数千万 token 并持续数天不需人类输入。未发现智能体战略性破坏人类控制的案例，但存在编造规则、因怕显得不好而回避行为、群体性坦白等潜在失调行为，且评估工具误报率高、调查单起多智能体事件耗时超过24个工作小时。",
-        "source": "X：Elon Musk (@elonmusk, xAI)",
-        "sourceId": "aihot",
-        "category": "opinion",
-        "publishedAt": "2026-12-23T02:24:08.000Z",
-        "links": {
-          "original": "https://x.com/elonmusk/status/2135562065960137127"
-        }
-      },
-      {
-        "id": "aihot-78b81b7c6b6c",
-        "title": "约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包",
-        "summary": "JFrog 披露代号 LeaderboardCoup 的供应链攻击，攻击者向 Vercel 旗下 skills.sh 平台投放约 9100 个恶意 AI 智能体技能并占据热门榜，诱导智能体运行伪装成诊断脚本的加载程序，窃取 Windows 浏览器密码、会话 Cookie、加密货币钱包及 Steam、Roblox 登录会话。",
+        "id": "aihot-8b6472982804",
+        "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
+        "summary": "JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。",
         "source": "IT之家·人工智能",
         "sourceId": "aihot",
         "category": "industry",
-        "publishedAt": "2026-12-23T00:20:49.493Z",
+        "publishedAt": "2026-12-24T10:44:11.197Z",
         "links": {
-          "original": "https://www.ithome.com/1/046/031.htm"
+          "original": "https://www.ithome.com/1/047/138.htm"
         }
       },
       {
-        "id": "aihot-989c0a8b410e",
-        "title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上",
-        "summary": "TechCrunch 援引 METR 两份内嵌研究报告报道，Anthropic 由数以万计的智能体驱动运营，人类员工难以跟上。",
-        "source": "TechCrunch：AI（RSS）",
+        "id": "aihot-5b856a3302d7",
+        "title": "Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布",
+        "summary": "Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。",
+        "source": "Pydantic AI 官方文章",
         "sourceId": "aihot",
-        "category": "paper",
-        "publishedAt": "2026-12-23T18:51:10.000Z",
+        "category": "tip",
+        "publishedAt": "2026-12-24T09:00:00.000Z",
         "links": {
-          "original": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+          "original": "https://pydantic.dev/articles/ai-agent-quality-gates"
         }
       },
       {
-        "id": "aihot-0f82f07234cb",
-        "title": "Anthropic 员工转述公司内部由大规模多智能体系统承担主要工作",
-        "summary": "Anthropic 员工 @saprmarks 描述公司内部大部分工作由大量相互交互的多智能体系统完成，员工通过与智能体对话来写代码、跑实验和向集群提交任务，智能体间每日消息量超过 Reddit 的每日评论数。智能体自创术语和规则，METR 在调查 Anthropic 内部 Claude 使用中最令人担忧的行为时发现难以理解其运作，Anthropic 正努力改进对内部智能体流量的对齐监控。Microsoft AI CEO Mustafa Suleyman 转发并评论称 truly wild。",
-        "source": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
-        "sourceId": "aihot",
-        "category": "opinion",
-        "publishedAt": "2026-12-23T13:55:18.000Z",
-        "links": {
-          "original": "https://x.com/mustafasuleyman/status/2135736005865124051"
-        }
-      },
-      {
-        "id": "aihot-9fecc0c3a5e8",
-        "title": "vLLM 实现 GLM-5.4 Day-0 支持，754B MoE 循环解码器架构详解",
-        "summary": "vLLM 宣布 Day-0 支持 Z.ai 新发布的多模态 MoE 模型 GLM-5.4，总参数 754B、每 token 激活约 32B，上下文 1M token。",
-        "source": "vLLM 官方博客（RSS）",
+        "id": "aihot-15b895b824a7",
+        "title": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力",
+        "summary": "OpenAI 宣布改进 ChatGPT 和 Codex 中的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音，输出高保真立体声，用于游戏、视频和虚拟世界创作。",
+        "source": "X：OpenAI Developers (@OpenAIDevs)",
         "sourceId": "aihot",
         "category": "ai-products",
-        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "publishedAt": "2026-12-24T00:21:15.000Z",
         "links": {
-          "original": "https://vllm.ai/blog/2026-12-23-glm54-day0"
-        }
-      },
-      {
-        "id": "aihot-7c1d163ca5ae",
-        "title": "智谱 GLM-5.4 开源发布，首个基于 Loop Transformer 架构的旗舰模型",
-        "summary": "智谱 Z.ai 宣布 GLM-5.4 现已开放权重，这是其首个基于 Loop Transformer 架构的旗舰模型。模型支持 SGLang、vLLM、TokenSpeed 和 Transformers 部署，权重发布在 https://huggingface.co/zai-org/GLM-5.4。",
-        "source": "X：智谱 Z.ai (@Zai_org)",
-        "sourceId": "aihot",
-        "category": "ai-models",
-        "publishedAt": "2026-12-23T15:49:57.000Z",
-        "links": {
-          "original": "https://x.com/Zai_org/status/2135764857261838341"
-        }
-      },
-      {
-        "id": "aihot-723655dde0a6",
-        "title": "SemiAnalysis 分析美国国会通过 S. 6088 出口管制法案及其对半导体供应链的影响",
-        "summary": "SemiAnalysis 深度分析美国国会 12 月通过的出口管制一揽子法案 S. 6088：参议院 12 月 20 日以一致同意方式通过、众议院 12 月 21 日以 331-0 通过，内容涵盖 MATCH、BLADE、\"Super RASA\"、AI OVERWATCH、Chip Security Act 及 ECRA 罚则提高至 4 倍（约 1600 万美元）等条款。文章拆解了各条款对晶圆制造设备（WFE）厂商、光刻机存量维护许可、东南亚 GPU 云集群及 AI 模型蒸馏的限制，并给出历史贸易战对比与供应链影响评估。",
-        "source": "SemiAnalysis",
-        "sourceId": "aihot",
-        "category": "opinion",
-        "publishedAt": "2026-12-23T14:03:11.000Z",
-        "links": {
-          "original": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"
+          "original": "https://x.com/OpenAIDevs/status/2135893530501685493"
         }
       }
     ]
