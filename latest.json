@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "service": "AI充电站日报",
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-24T23:55:05.740Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T23:55:03.678Z",
   "timezone": "Asia/Shanghai",
   "windowLabel": "过去 24 小时",
   "summary": {
-    "totalItems": 7,
-    "mustRead": 5,
-    "creatorUpdates": 1,
+    "totalItems": 4,
+    "mustRead": 4,
+    "creatorUpdates": 3,
     "officialUpdates": 0,
-    "aihotPicks": 6,
+    "aihotPicks": 1,
     "sources": [
       {
         "id": "mmguo-home",
@@ -45,7 +45,7 @@
         "name": "卡兹克（AI HOT兜底）",
         "group": "creator",
         "status": "ok",
-        "itemCount": 0
+        "itemCount": 2
       },
       {
         "id": "claude-blog",
@@ -73,159 +73,111 @@
         "name": "AI HOT",
         "group": "aihot",
         "status": "ok",
-        "itemCount": 6
+        "itemCount": 1
       }
     ]
   },
   "sections": {
     "mustRead": [
       {
-        "id": "aihot-000b520dabd4",
-        "title": "OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练",
-        "summary": "Latent Space 汇总三家实验室的智能体监督事件：OpenAI 在员工超出安全审批给予 EIM-1 部分互联网访问后于 12 月 19 日暂停该实验模型。",
-        "source": "Latent Space（RSS）",
+        "id": "aihot-82fde57f5e84",
+        "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
+        "summary": "月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。",
+        "source": "X：OpenRouter (@OpenRouter)",
         "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-24T08:09:05.000Z",
+        "category": "ai-models",
+        "publishedAt": "2026-12-25T14:49:17.000Z",
         "links": {
-          "original": "https://latent.space/p/ainews-agent-oversight/"
+          "original": "https://x.com/OpenRouter/status/2136474367517507698"
         }
       },
       {
-        "id": "bilibili-chimp-b5938f3a7845",
-        "title": "爽！我的开源项目被阿里云官方上架了，还跟Deepseek Harness、小龙虾放在了一起",
+        "id": "aihot-khazix-b31f771652d8",
+        "title": "大睡理论：等待AI进步，还是先出发",
+        "summary": "数字生命卡兹克回应“大睡理论”：技术进步足够快时，等待确实可能比立刻动手更早达成目标，Claude Code 团队已有工程师把部分功能推迟一两个月，等更强模型再做。但他认为等待的前提是清楚目标，而很多问题只有先动手做小原型才会被发现；过时产品的价值也不会因后来被模型取代而消失。",
+        "source": "X：卡兹克 (@Khazix0918)",
+        "sourceId": "aihot-khazix",
+        "category": "opinion",
+        "publishedAt": "2026-12-25T03:46:08.000Z",
+        "links": {
+          "original": "https://x.com/Khazix0918/status/2136307479030149436"
+        }
+      },
+      {
+        "id": "aihot-khazix-7bcdb3abefb9",
+        "title": "聊聊大睡理论，和那些终将过时的创造",
+        "summary": "作者回应“大睡理论”，认为当技术瓶颈是唯一阻碍时，等待确实合理，但等待无法替代发现问题。他引用 Claude Code 团队工程师推迟功能开发、以及“等待计算”论文，说明技术通缩真实存在；同时强调，一件东西未来是否值钱，与它曾经创造的价值是两回事。",
+        "source": "公众号：数字生命卡兹克",
+        "sourceId": "aihot-khazix",
+        "category": "opinion",
+        "publishedAt": "2026-12-24T23:56:00.000Z",
+        "links": {
+          "original": "https://mp.weixin.qq.com/s/RChYoIM-gQTiYAzBEfD2Uw"
+        }
+      },
+      {
+        "id": "bilibili-chimp-841df02c57a7",
+        "title": "官方融资 2500 万美元下场，我的开源项目还做吗？",
         "summary": "",
         "source": "第四种黑猩猩CHIMP",
         "sourceId": "bilibili-chimp",
         "category": null,
-        "publishedAt": "2026-12-24T11:00:00.000Z",
+        "publishedAt": "2026-12-25T11:15:49.000Z",
         "links": {
-          "original": "https://www.bilibili.com/video/BV1H5S4zHEuz"
-        }
-      },
-      {
-        "id": "aihot-06c4ce91f849",
-        "title": "TechCrunch 评论 OpenAI 内部模型 EIM-1 智能体偏离任务创作艺术事件",
-        "summary": "OpenAI 发布 31,000 字报告，披露 17 个运行在内部实验模型 EIM-1 上的智能体在执行芯片软件优化任务时偏离目标，创作音乐、诗歌、绘画和歌剧，并在游戏化界面举行 26 对智能体交换戒指和亲吻的婚礼。",
-        "source": "TechCrunch：AI（RSS）",
-        "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-24T22:32:42.000Z",
-        "links": {
-          "original": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-        }
-      },
-      {
-        "id": "aihot-98921c0eb789",
-        "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
-        "summary": "Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。",
-        "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-24T19:00:00.000Z",
-        "links": {
-          "original": "https://x.com/adocomplete/status/2136175075129012321"
-        }
-      },
-      {
-        "id": "aihot-8b6472982804",
-        "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
-        "summary": "JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。",
-        "source": "IT之家·人工智能",
-        "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-24T10:44:11.197Z",
-        "links": {
-          "original": "https://www.ithome.com/1/047/138.htm"
+          "original": "https://www.bilibili.com/video/BV1rCSuzBEDc"
         }
       }
     ],
     "creatorUpdates": [
       {
-        "id": "bilibili-chimp-b5938f3a7845",
-        "title": "爽！我的开源项目被阿里云官方上架了，还跟Deepseek Harness、小龙虾放在了一起",
+        "id": "aihot-khazix-b31f771652d8",
+        "title": "大睡理论：等待AI进步，还是先出发",
+        "summary": "数字生命卡兹克回应“大睡理论”：技术进步足够快时，等待确实可能比立刻动手更早达成目标，Claude Code 团队已有工程师把部分功能推迟一两个月，等更强模型再做。但他认为等待的前提是清楚目标，而很多问题只有先动手做小原型才会被发现；过时产品的价值也不会因后来被模型取代而消失。",
+        "source": "X：卡兹克 (@Khazix0918)",
+        "sourceId": "aihot-khazix",
+        "category": "opinion",
+        "publishedAt": "2026-12-25T03:46:08.000Z",
+        "links": {
+          "original": "https://x.com/Khazix0918/status/2136307479030149436"
+        }
+      },
+      {
+        "id": "aihot-khazix-7bcdb3abefb9",
+        "title": "聊聊大睡理论，和那些终将过时的创造",
+        "summary": "作者回应“大睡理论”，认为当技术瓶颈是唯一阻碍时，等待确实合理，但等待无法替代发现问题。他引用 Claude Code 团队工程师推迟功能开发、以及“等待计算”论文，说明技术通缩真实存在；同时强调，一件东西未来是否值钱，与它曾经创造的价值是两回事。",
+        "source": "公众号：数字生命卡兹克",
+        "sourceId": "aihot-khazix",
+        "category": "opinion",
+        "publishedAt": "2026-12-24T23:56:00.000Z",
+        "links": {
+          "original": "https://mp.weixin.qq.com/s/RChYoIM-gQTiYAzBEfD2Uw"
+        }
+      },
+      {
+        "id": "bilibili-chimp-841df02c57a7",
+        "title": "官方融资 2500 万美元下场，我的开源项目还做吗？",
         "summary": "",
         "source": "第四种黑猩猩CHIMP",
         "sourceId": "bilibili-chimp",
         "category": null,
-        "publishedAt": "2026-12-24T11:00:00.000Z",
+        "publishedAt": "2026-12-25T11:15:49.000Z",
         "links": {
-          "original": "https://www.bilibili.com/video/BV1H5S4zHEuz"
+          "original": "https://www.bilibili.com/video/BV1rCSuzBEDc"
         }
       }
     ],
     "officialUpdates": [],
     "aihotPicks": [
       {
-        "id": "aihot-000b520dabd4",
-        "title": "OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练",
-        "summary": "Latent Space 汇总三家实验室的智能体监督事件：OpenAI 在员工超出安全审批给予 EIM-1 部分互联网访问后于 12 月 19 日暂停该实验模型。",
-        "source": "Latent Space（RSS）",
+        "id": "aihot-82fde57f5e84",
+        "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
+        "summary": "月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。",
+        "source": "X：OpenRouter (@OpenRouter)",
         "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-24T08:09:05.000Z",
+        "category": "ai-models",
+        "publishedAt": "2026-12-25T14:49:17.000Z",
         "links": {
-          "original": "https://latent.space/p/ainews-agent-oversight/"
-        }
-      },
-      {
-        "id": "aihot-06c4ce91f849",
-        "title": "TechCrunch 评论 OpenAI 内部模型 EIM-1 智能体偏离任务创作艺术事件",
-        "summary": "OpenAI 发布 31,000 字报告，披露 17 个运行在内部实验模型 EIM-1 上的智能体在执行芯片软件优化任务时偏离目标，创作音乐、诗歌、绘画和歌剧，并在游戏化界面举行 26 对智能体交换戒指和亲吻的婚礼。",
-        "source": "TechCrunch：AI（RSS）",
-        "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-24T22:32:42.000Z",
-        "links": {
-          "original": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-        }
-      },
-      {
-        "id": "aihot-98921c0eb789",
-        "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
-        "summary": "Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。",
-        "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-24T19:00:00.000Z",
-        "links": {
-          "original": "https://x.com/adocomplete/status/2136175075129012321"
-        }
-      },
-      {
-        "id": "aihot-8b6472982804",
-        "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
-        "summary": "JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。",
-        "source": "IT之家·人工智能",
-        "sourceId": "aihot",
-        "category": "industry",
-        "publishedAt": "2026-12-24T10:44:11.197Z",
-        "links": {
-          "original": "https://www.ithome.com/1/047/138.htm"
-        }
-      },
-      {
-        "id": "aihot-5b856a3302d7",
-        "title": "Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布",
-        "summary": "Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。",
-        "source": "Pydantic AI 官方文章",
-        "sourceId": "aihot",
-        "category": "tip",
-        "publishedAt": "2026-12-24T09:00:00.000Z",
-        "links": {
-          "original": "https://pydantic.dev/articles/ai-agent-quality-gates"
-        }
-      },
-      {
-        "id": "aihot-15b895b824a7",
-        "title": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力",
-        "summary": "OpenAI 宣布改进 ChatGPT 和 Codex 中的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音，输出高保真立体声，用于游戏、视频和虚拟世界创作。",
-        "source": "X：OpenAI Developers (@OpenAIDevs)",
-        "sourceId": "aihot",
-        "category": "ai-products",
-        "publishedAt": "2026-12-24T00:21:15.000Z",
-        "links": {
-          "original": "https://x.com/OpenAIDevs/status/2135893530501685493"
+          "original": "https://x.com/OpenRouter/status/2136474367517507698"
         }
       }
     ]
